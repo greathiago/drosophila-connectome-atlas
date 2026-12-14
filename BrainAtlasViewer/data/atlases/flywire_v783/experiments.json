@@ -1,0 +1,4249 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_id": "flywire_v783",
+  "generated_at_utc": "2026-12-14T12:17:07.247559+00:00",
+  "model_reference": "Shiu et al. (2024, Nature) Whole-brain Drosophila LIF model",
+  "n_trials": 10,
+  "ci95_method": "Student-t (df=9, t=2.262157)",
+  "experiments": [
+    {
+      "id": "baseline_spontaneous",
+      "name_en": "Spontaneous Resting Baseline",
+      "name_pt": "Atividade Espontânea de Repouso (Baseline)",
+      "description_pt": "Ruído sináptico sublimiar tônico (5 Hz, 5 mV) em 5% das aferências sensoriais para medir o estado basal de repouso da rede de 138.639 neurônios.",
+      "experiment_type": "baseline",
+      "stimulated_regions": [
+        "ol_visual_sensory",
+        "olf_sensory_receptors",
+        "chemo_gustatory_sensory",
+        "sens_mechano_auditory",
+        "sens_ascending_body"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 5.0,
+        "stimulated_neuron_count": 847,
+        "criteria": "5% reproducible random sample (seed=783) across all 5 sensory afferent regions at 5 Hz sub-threshold (5.0 mV) Poisson noise",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 22718.9,
+        "total_spikes_ci95_half": 51010.9,
+        "total_active_neurons_mean": 1152.6,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 0.0,
+          "aDN2_hz": 0.0,
+          "aBN1_hz": 0.0,
+          "DNp01_giant_fiber_mean_hz": 0.0,
+          "DNp01_giant_fiber_max_hz": 0.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.0082,
+            "std_hz": 0.0259,
+            "ci95_half_hz": 0.0185,
+            "active_frac": 0.00046,
+            "peak_hz": 0.1152,
+            "onset_ms": 262.0,
+            "norm": 0.00367
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 0.1046,
+            "std_hz": 0.3301,
+            "ci95_half_hz": 0.2361,
+            "active_frac": 0.00475,
+            "peak_hz": 0.343,
+            "onset_ms": 236.0,
+            "norm": 0.04475
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.223,
+            "std_hz": 0.7051,
+            "ci95_half_hz": 0.5044,
+            "active_frac": 0.00976,
+            "peak_hz": 0.7654,
+            "onset_ms": 230.0,
+            "norm": 0.09055
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.4826,
+            "std_hz": 1.526,
+            "ci95_half_hz": 1.0916,
+            "active_frac": 0.01514,
+            "peak_hz": 1.1196,
+            "onset_ms": 228.0,
+            "norm": 0.17714
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.3601,
+            "std_hz": 1.1388,
+            "ci95_half_hz": 0.8147,
+            "active_frac": 0.01172,
+            "peak_hz": 0.9035,
+            "onset_ms": 230.0,
+            "norm": 0.13835
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0309,
+            "std_hz": 0.0127,
+            "ci95_half_hz": 0.0091,
+            "active_frac": 0.01348,
+            "peak_hz": 0.2451,
+            "onset_ms": 10.0,
+            "norm": 0.01369
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0187,
+            "std_hz": 0.059,
+            "ci95_half_hz": 0.0422,
+            "active_frac": 0.00386,
+            "peak_hz": 0.4827,
+            "onset_ms": 278.0,
+            "norm": 0.00833
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0788,
+            "std_hz": 0.2492,
+            "ci95_half_hz": 0.1783,
+            "active_frac": 0.00466,
+            "peak_hz": 0.4902,
+            "onset_ms": 248.0,
+            "norm": 0.03412
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 3.3033,
+            "std_hz": 10.4459,
+            "ci95_half_hz": 7.4725,
+            "active_frac": 0.06358,
+            "peak_hz": 8.6567,
+            "onset_ms": 234.0,
+            "norm": 0.65648
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 3.4148,
+            "std_hz": 10.7984,
+            "ci95_half_hz": 7.7247,
+            "active_frac": 0.07499,
+            "peak_hz": 7.2532,
+            "onset_ms": 232.0,
+            "norm": 0.66798
+          },
+          "mb_output_neurons": {
+            "mean_hz": 8.0458,
+            "std_hz": 25.4432,
+            "ci95_half_hz": 18.2009,
+            "active_frac": 0.07708,
+            "peak_hz": 21.3542,
+            "onset_ms": 236.0,
+            "norm": 0.99066
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0068,
+            "std_hz": 0.0216,
+            "ci95_half_hz": 0.0154,
+            "active_frac": 0.00119,
+            "peak_hz": 0.1014,
+            "onset_ms": 314.0,
+            "norm": 0.00305
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0016,
+            "std_hz": 0.0051,
+            "ci95_half_hz": 0.0037,
+            "active_frac": 8e-05,
+            "peak_hz": 0.0166,
+            "onset_ms": null,
+            "norm": 0.00072
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0017,
+            "std_hz": 0.0052,
+            "ci95_half_hz": 0.0037,
+            "active_frac": 0.00018,
+            "peak_hz": 0.0265,
+            "onset_ms": null,
+            "norm": 0.00076
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0001,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0017,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0183,
+            "std_hz": 0.0015,
+            "ci95_half_hz": 0.0011,
+            "active_frac": 0.00839,
+            "peak_hz": 0.0553,
+            "onset_ms": 90.0,
+            "norm": 0.00816
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 8.2355,
+            "std_hz": 26.0424,
+            "ci95_half_hz": 18.6296,
+            "active_frac": 0.08544,
+            "peak_hz": 16.8977,
+            "onset_ms": 224.0,
+            "norm": 1.0
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 3.881,
+            "std_hz": 12.2729,
+            "ci95_half_hz": 8.7795,
+            "active_frac": 0.07162,
+            "peak_hz": 8.7119,
+            "onset_ms": 228.0,
+            "norm": 0.71314
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.8065,
+            "std_hz": 2.4827,
+            "ci95_half_hz": 1.776,
+            "active_frac": 0.03988,
+            "peak_hz": 1.9941,
+            "onset_ms": 30.0,
+            "norm": 0.26603
+          },
+          "out_descending": {
+            "mean_hz": 0.3349,
+            "std_hz": 1.059,
+            "ci95_half_hz": 0.7575,
+            "active_frac": 0.01339,
+            "peak_hz": 1.1162,
+            "onset_ms": 234.0,
+            "norm": 0.12994
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 0.0691,
+            "std_hz": 0.2185,
+            "ci95_half_hz": 0.1563,
+            "active_frac": 0.00545,
+            "peak_hz": 0.9091,
+            "onset_ms": 258.0,
+            "norm": 0.03006
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0233,
+            "std_hz": 0.0097,
+            "ci95_half_hz": 0.007,
+            "active_frac": 0.01045,
+            "peak_hz": 0.1972,
+            "onset_ms": 18.0,
+            "norm": 0.01036
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.022,
+            "std_hz": 0.0039,
+            "ci95_half_hz": 0.0028,
+            "active_frac": 0.01015,
+            "peak_hz": 0.072,
+            "onset_ms": 20.0,
+            "norm": 0.00979
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.2015,
+            "std_hz": 0.6373,
+            "ci95_half_hz": 0.4559,
+            "active_frac": 0.01031,
+            "peak_hz": 1.145,
+            "onset_ms": 238.0,
+            "norm": 0.08258
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0037,
+            "std_hz": 0.0118,
+            "ci95_half_hz": 0.0085,
+            "active_frac": 0.00031,
+            "peak_hz": 0.0272,
+            "onset_ms": null,
+            "norm": 0.00166
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.0101,
+            "std_hz": 0.032,
+            "ci95_half_hz": 0.0229,
+            "active_frac": 0.00059,
+            "peak_hz": 0.0989,
+            "onset_ms": 244.0,
+            "norm": 0.00452
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Weak sub-threshold 5 Hz (5.0 mV) tonic Poisson noise across 5% of sensory afferents maintains sparse spontaneous resting activity without igniting runaway sensory-motor cascades.",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940606056905,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.2,
+            "std_hz": 73.365,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940627690246,
+            "cell_type": "lLN2X03",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940634034839,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940631287912,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940630183286,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940630945335,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940622920074,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940630571052,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 23.0,
+            "std_hz": 72.732,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN2_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aBN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "sugar_feeding_per",
+      "name_en": "Sugar Feeding Reflex (PER / MN9)",
+      "name_pt": "Reflexo de Alimentação por Açúcar (PER / MN9)",
+      "description_pt": "Estimulação a 180 Hz dos 29 receptores labiais de açúcar de Shiu et al. (2024, Nature), recrutando a zona subesofágica (SEZ) até o neurônio motor proboscidal MN9.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "chemo_gustatory_sensory"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 180.0,
+        "stimulated_neuron_count": 29,
+        "criteria": "29 bilateral Shiu et al. (2024, Nature) labellar sugar-sensing GRNs (cell_type=LB3) at 180 Hz",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 10945.6,
+        "total_spikes_ci95_half": 173.1,
+        "total_active_neurons_mean": 420.9,
+        "canonical_markers": {
+          "MN9_hz": 99.2,
+          "aDN1_hz": 0.0,
+          "aDN2_hz": 0.0,
+          "aBN1_hz": 0.0,
+          "DNp01_giant_fiber_mean_hz": 0.0,
+          "DNp01_giant_fiber_max_hz": 0.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.2036,
+            "std_hz": 0.0065,
+            "ci95_half_hz": 0.0046,
+            "active_frac": 0.00351,
+            "peak_hz": 0.4896,
+            "onset_ms": 6.0,
+            "norm": 0.06133
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 2.7434,
+            "std_hz": 0.0772,
+            "ci95_half_hz": 0.0553,
+            "active_frac": 0.06405,
+            "peak_hz": 4.1272,
+            "onset_ms": 6.0,
+            "norm": 0.43682
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.0514,
+            "std_hz": 0.006,
+            "ci95_half_hz": 0.0043,
+            "active_frac": 0.00509,
+            "peak_hz": 0.4018,
+            "onset_ms": 44.0,
+            "norm": 0.01659
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.0008,
+            "std_hz": 0.0003,
+            "ci95_half_hz": 0.0002,
+            "active_frac": 0.00016,
+            "peak_hz": 0.0267,
+            "onset_ms": null,
+            "norm": 0.00026
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.0143,
+            "std_hz": 0.0008,
+            "ci95_half_hz": 0.0006,
+            "active_frac": 0.00051,
+            "peak_hz": 0.0602,
+            "onset_ms": 450.0,
+            "norm": 0.0047
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 12.7789,
+            "std_hz": 0.1809,
+            "ci95_half_hz": 0.1294,
+            "active_frac": 0.07108,
+            "peak_hz": 17.0343,
+            "onset_ms": 0.0,
+            "norm": 0.86806
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.0042,
+            "std_hz": 0.0088,
+            "ci95_half_hz": 0.0063,
+            "active_frac": 0.00208,
+            "peak_hz": 0.5208,
+            "onset_ms": 106.0,
+            "norm": 0.00139
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 1.544,
+            "std_hz": 0.054,
+            "ci95_half_hz": 0.0387,
+            "active_frac": 0.04534,
+            "peak_hz": 3.2333,
+            "onset_ms": 10.0,
+            "norm": 0.309
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 19.5291,
+            "std_hz": 0.8558,
+            "ci95_half_hz": 0.6122,
+            "active_frac": 0.24727,
+            "peak_hz": 36.3636,
+            "onset_ms": 16.0,
+            "norm": 1.0
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.0956,
+            "std_hz": 0.0068,
+            "ci95_half_hz": 0.0049,
+            "active_frac": 0.00216,
+            "peak_hz": 0.2341,
+            "onset_ms": 40.0,
+            "norm": 0.03021
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.1332,
+            "std_hz": 0.0135,
+            "ci95_half_hz": 0.0097,
+            "active_frac": 0.00916,
+            "peak_hz": 1.0496,
+            "onset_ms": 30.0,
+            "norm": 0.04138
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Activating the 29 bilateral Shiu et al. (2024) labellar sugar-sensing GRNs (LB3) at 180 Hz drives robust SEZ processing and reliably recruits proboscis extension motor neuron MN9 (~90-110 Hz).",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940618165019,
+            "cell_type": "CB0700",
+            "canonical_alias": "",
+            "region_id": "out_motor",
+            "side": "left",
+            "firing_rate_hz": 230.6,
+            "std_hz": 13.533,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940630868793,
+            "cell_type": "CB0700",
+            "canonical_alias": "",
+            "region_id": "out_motor",
+            "side": "right",
+            "firing_rate_hz": 225.0,
+            "std_hz": 12.693,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940622695448,
+            "cell_type": "CB0248",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 217.6,
+            "std_hz": 2.951,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940629778554,
+            "cell_type": "MNx01",
+            "canonical_alias": "",
+            "region_id": "out_motor",
+            "side": "right",
+            "firing_rate_hz": 201.6,
+            "std_hz": 9.228,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940627383685,
+            "cell_type": "CB0248",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 201.4,
+            "std_hz": 2.119,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940629888530,
+            "cell_type": "CB0192",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 173.6,
+            "std_hz": 3.978,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940619973712,
+            "cell_type": "CB0118",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 171.0,
+            "std_hz": 1.944,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940640589171,
+            "cell_type": "DNge031",
+            "canonical_alias": "",
+            "region_id": "out_descending",
+            "side": "left",
+            "firing_rate_hz": 154.8,
+            "std_hz": 5.978,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 99.2,
+            "std": 5.095,
+            "sem": 1.611,
+            "ci95_half": 3.644,
+            "ci95_low": 95.555,
+            "ci95_high": 102.844
+          },
+          "aDN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN2_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aBN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "bitter_avoidance",
+      "name_en": "Bitter Taste Avoidance & Feeding Suppression",
+      "name_pt": "Aversão a Sabor Amargo e Supressão de Alimentação",
+      "description_pt": "Estimulação a 150 Hz dos 20 receptores labiais de amargo de Shiu et al. (2024) isoladamente e em co-estimulação com açúcar (180 Hz) para testar a supressão inibitória do MN9.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "chemo_gustatory_sensory"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 150.0,
+        "stimulated_neuron_count": 20,
+        "criteria": "20 Shiu et al. (2024, Nature) labellar bitter-sensing GRNs (LB1a-d) at 150 Hz (plus sugar 180 Hz + bitter 150 Hz co-stimulation)",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 2310.5,
+        "total_spikes_ci95_half": 46.2,
+        "total_active_neurons_mean": 70.1,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 0.0,
+          "aDN2_hz": 0.0,
+          "aBN1_hz": 0.0,
+          "DNp01_giant_fiber_mean_hz": 0.0,
+          "DNp01_giant_fiber_max_hz": 0.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.0362,
+            "std_hz": 0.0046,
+            "ci95_half_hz": 0.0033,
+            "active_frac": 0.00253,
+            "peak_hz": 0.144,
+            "onset_ms": 30.0,
+            "norm": 0.01676
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 0.3083,
+            "std_hz": 0.0115,
+            "ci95_half_hz": 0.0082,
+            "active_frac": 0.00698,
+            "peak_hz": 0.5085,
+            "onset_ms": 6.0,
+            "norm": 0.12664
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.0246,
+            "std_hz": 0.0024,
+            "ci95_half_hz": 0.0017,
+            "active_frac": 0.00115,
+            "peak_hz": 0.0765,
+            "onset_ms": 22.0,
+            "norm": 0.01145
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.0048,
+            "std_hz": 0.0009,
+            "ci95_half_hz": 0.0006,
+            "active_frac": 0.00037,
+            "peak_hz": 0.0267,
+            "onset_ms": null,
+            "norm": 0.00226
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.006,
+            "std_hz": 0.0003,
+            "ci95_half_hz": 0.0002,
+            "active_frac": 0.00015,
+            "peak_hz": 0.0226,
+            "onset_ms": null,
+            "norm": 0.00282
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 7.3475,
+            "std_hz": 0.1611,
+            "ci95_half_hz": 0.1153,
+            "active_frac": 0.04902,
+            "peak_hz": 10.7843,
+            "onset_ms": 0.0,
+            "norm": 1.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.0206,
+            "std_hz": 0.0017,
+            "ci95_half_hz": 0.0012,
+            "active_frac": 0.00225,
+            "peak_hz": 0.13,
+            "onset_ms": 44.0,
+            "norm": 0.00961
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 0.0647,
+            "std_hz": 0.0048,
+            "ci95_half_hz": 0.0034,
+            "active_frac": 0.00423,
+            "peak_hz": 0.1925,
+            "onset_ms": 24.0,
+            "norm": 0.02954
+          },
+          "out_endocrine": {
+            "mean_hz": 0.1184,
+            "std_hz": 0.0284,
+            "ci95_half_hz": 0.0203,
+            "active_frac": 0.01711,
+            "peak_hz": 1.3158,
+            "onset_ms": 70.0,
+            "norm": 0.05273
+          },
+          "out_motor": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Activating Shiu et al. (2024) labellar bitter GRNs (LB1a-d) at 150 Hz recruits aversive SEZ circuits without triggering MN9 (0 Hz) and strongly suppresses MN9 firing during sugar+bitter co-presentation.",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940620553094,
+            "cell_type": "CB0159",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 170.8,
+            "std_hz": 3.676,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940614635175,
+            "cell_type": "CB0159",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 168.6,
+            "std_hz": 4.006,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940624600840,
+            "cell_type": "CB0219",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 125.2,
+            "std_hz": 2.86,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940628683063,
+            "cell_type": "CB0099",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 81.0,
+            "std_hz": 3.018,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940638557312,
+            "cell_type": "CB2355",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 76.0,
+            "std_hz": 2.981,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940626826288,
+            "cell_type": "CB0219",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 66.6,
+            "std_hz": 2.503,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940623381286,
+            "cell_type": "CB0254",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 66.2,
+            "std_hz": 2.898,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940621818790,
+            "cell_type": "CB0211",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 60.6,
+            "std_hz": 2.675,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN2_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aBN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        },
+        "co_stimulation": {
+          "protocol": "Sugar GRNs (29 neurons, 180 Hz) + Bitter GRNs (20 neurons, 150 Hz)",
+          "n_trials": 10,
+          "MN9_suppression": {
+            "pre_lesion_hz": 99.2,
+            "pre_lesion_ci95_half_hz": 3.6445,
+            "post_lesion_hz": 12.8,
+            "post_lesion_ci95_half_hz": 5.9642,
+            "reduction_pct": 87.1,
+            "reduction_pct_std": 8.71,
+            "reduction_pct_ci95_half": 6.23
+          },
+          "total_spikes_mean": 10886.6,
+          "canonical_markers": {
+            "MN9_hz": 12.8,
+            "aDN1_hz": 0.0,
+            "aDN2_hz": 0.0,
+            "aBN1_hz": 0.0,
+            "DNp01_giant_fiber_mean_hz": 0.0,
+            "DNp01_giant_fiber_max_hz": 0.0,
+            "LC4_mean_hz": 0.0,
+            "LC4_active_count": 0,
+            "LPLC2_mean_hz": 0.0,
+            "LPLC2_active_count": 0
+          },
+          "canonical_markers_ci95": {
+            "MN9_hz": {
+              "mean": 12.8,
+              "std": 8.337,
+              "sem": 2.636,
+              "ci95_half": 5.964,
+              "ci95_low": 6.836,
+              "ci95_high": 18.764
+            },
+            "aDN1_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "aDN2_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "aBN1_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "DNp01_giant_fiber_mean_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "DNp01_giant_fiber_max_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "LC4_mean_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "LC4_active_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "LPLC2_mean_hz": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            },
+            "LPLC2_active_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "sem": 0.0,
+              "ci95_half": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "visual_looming_escape",
+      "name_en": "Visual Looming Escape (LPLC2 -> Giant Fiber DNp01)",
+      "name_pt": "Fuga a Predador em Aproximação (Visual Looming / Giant Fiber)",
+      "description_pt": "Estimulação visual unilateral no olho direito (fotorreceptores + lâmina L1/L2/L4 + detectores T4 a 150 Hz), propagando pela coluna óptica até LPLC2 e o neurônio gigante DNp01.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "ol_visual_sensory",
+        "ol_lamina",
+        "ol_medulla_lobula_plate"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 150.0,
+        "stimulated_neuron_count": 10720,
+        "criteria": "Right-eye photoreceptors (ol_visual_sensory) + right-eye lamina L1/L2/L4 + right-eye T4 motion detectors at 150 Hz (10,720 neurons upstream of vp_lobula_columnar)",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 895840.8,
+        "total_spikes_ci95_half": 1178.9,
+        "total_active_neurons_mean": 16758.5,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 0.0,
+          "aDN2_hz": 0.0,
+          "aBN1_hz": 0.0,
+          "DNp01_giant_fiber_mean_hz": 30.4,
+          "DNp01_giant_fiber_max_hz": 42.0,
+          "LC4_mean_hz": 0.031,
+          "LC4_active_count": 1,
+          "LPLC2_mean_hz": 4.858,
+          "LPLC2_active_count": 59
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.0189,
+            "std_hz": 0.0023,
+            "ci95_half_hz": 0.0017,
+            "active_frac": 0.00184,
+            "peak_hz": 0.1152,
+            "onset_ms": 28.0,
+            "norm": 0.00435
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 0.3431,
+            "std_hz": 0.0334,
+            "ci95_half_hz": 0.0239,
+            "active_frac": 0.02538,
+            "peak_hz": 0.8278,
+            "onset_ms": 12.0,
+            "norm": 0.06848
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.9681,
+            "std_hz": 0.063,
+            "ci95_half_hz": 0.0451,
+            "active_frac": 0.06548,
+            "peak_hz": 1.6456,
+            "onset_ms": 6.0,
+            "norm": 0.15718
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.0161,
+            "std_hz": 0.002,
+            "ci95_half_hz": 0.0014,
+            "active_frac": 0.0016,
+            "peak_hz": 0.0533,
+            "onset_ms": 60.0,
+            "norm": 0.00371
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.5158,
+            "std_hz": 0.0361,
+            "ci95_half_hz": 0.0258,
+            "active_frac": 0.0402,
+            "peak_hz": 0.9035,
+            "onset_ms": 6.0,
+            "norm": 0.09656
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0578,
+            "std_hz": 0.0082,
+            "ci95_half_hz": 0.0059,
+            "active_frac": 0.00748,
+            "peak_hz": 0.8885,
+            "onset_ms": 16.0,
+            "norm": 0.01304
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0131,
+            "std_hz": 0.0062,
+            "ci95_half_hz": 0.0044,
+            "active_frac": 0.00269,
+            "peak_hz": 0.2985,
+            "onset_ms": 56.0,
+            "norm": 0.00302
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.3333,
+            "std_hz": 0.1162,
+            "ci95_half_hz": 0.0831,
+            "active_frac": 0.05938,
+            "peak_hz": 3.125,
+            "onset_ms": 52.0,
+            "norm": 0.06678
+          },
+          "ol_lamina": {
+            "mean_hz": 27.9221,
+            "std_hz": 0.0847,
+            "ci95_half_hz": 0.0606,
+            "active_frac": 0.26995,
+            "peak_hz": 28.8197,
+            "onset_ms": 0.0,
+            "norm": 0.78108
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 3.0009,
+            "std_hz": 0.0174,
+            "ci95_half_hz": 0.0124,
+            "active_frac": 0.03911,
+            "peak_hz": 3.7525,
+            "onset_ms": 2.0,
+            "norm": 0.32188
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 2.7161,
+            "std_hz": 0.0138,
+            "ci95_half_hz": 0.0099,
+            "active_frac": 0.04322,
+            "peak_hz": 4.9225,
+            "onset_ms": 2.0,
+            "norm": 0.30473
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 1.8839,
+            "std_hz": 0.0118,
+            "ci95_half_hz": 0.0084,
+            "active_frac": 0.08333,
+            "peak_hz": 2.6341,
+            "onset_ms": 4.0,
+            "norm": 0.24588
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 62.0928,
+            "std_hz": 0.2156,
+            "ci95_half_hz": 0.1542,
+            "active_frac": 0.41996,
+            "peak_hz": 63.695,
+            "onset_ms": 0.0,
+            "norm": 0.96216
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 73.2629,
+            "std_hz": 0.066,
+            "ci95_half_hz": 0.0472,
+            "active_frac": 0.48853,
+            "peak_hz": 74.7583,
+            "onset_ms": 0.0,
+            "norm": 1.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.0113,
+            "std_hz": 0.0027,
+            "ci95_half_hz": 0.0019,
+            "active_frac": 0.001,
+            "peak_hz": 0.1245,
+            "onset_ms": 20.0,
+            "norm": 0.00261
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 2.6239,
+            "std_hz": 0.1386,
+            "ci95_half_hz": 0.0991,
+            "active_frac": 0.14119,
+            "peak_hz": 4.8114,
+            "onset_ms": 6.0,
+            "norm": 0.2989
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 0.6473,
+            "std_hz": 0.1435,
+            "ci95_half_hz": 0.1026,
+            "active_frac": 0.05091,
+            "peak_hz": 3.6364,
+            "onset_ms": 20.0,
+            "norm": 0.11587
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 2.7866,
+            "std_hz": 0.1374,
+            "ci95_half_hz": 0.0983,
+            "active_frac": 0.10172,
+            "peak_hz": 4.9618,
+            "onset_ms": 2.0,
+            "norm": 0.3091
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 1.3295,
+            "std_hz": 0.0182,
+            "ci95_half_hz": 0.013,
+            "active_frac": 0.04643,
+            "peak_hz": 1.8334,
+            "onset_ms": 2.0,
+            "norm": 0.19632
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 1.852,
+            "std_hz": 0.0138,
+            "ci95_half_hz": 0.0099,
+            "active_frac": 0.02048,
+            "peak_hz": 2.4713,
+            "onset_ms": 2.0,
+            "norm": 0.2433
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Unilateral right-eye visual drive (photoreceptors + lamina L1/L2/L4 + T4 motion detectors at 150 Hz) activates lobula columnar looming detectors (LPLC2) and recruits the Giant Fiber descending neuron DNp01.",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940626979621,
+            "cell_type": "CT1",
+            "canonical_alias": "",
+            "region_id": "ol_medulla_lobula",
+            "side": "left",
+            "firing_rate_hz": 416.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940634612194,
+            "cell_type": "LPi15",
+            "canonical_alias": "",
+            "region_id": "ol_lobula_complex",
+            "side": "right",
+            "firing_rate_hz": 416.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940627190556,
+            "cell_type": "LPi14",
+            "canonical_alias": "",
+            "region_id": "ol_lobula_complex",
+            "side": "right",
+            "firing_rate_hz": 415.6,
+            "std_hz": 0.843,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940632504874,
+            "cell_type": "LPi14",
+            "canonical_alias": "",
+            "region_id": "ol_lobula_complex",
+            "side": "right",
+            "firing_rate_hz": 414.4,
+            "std_hz": 0.843,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940629382150,
+            "cell_type": "LPi12",
+            "canonical_alias": "",
+            "region_id": "ol_lobula_complex",
+            "side": "right",
+            "firing_rate_hz": 379.8,
+            "std_hz": 0.632,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940613531365,
+            "cell_type": "Dm19",
+            "canonical_alias": "",
+            "region_id": "ol_medulla_intrinsic",
+            "side": "right",
+            "firing_rate_hz": 347.0,
+            "std_hz": 1.054,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940624678581,
+            "cell_type": "Dm6",
+            "canonical_alias": "",
+            "region_id": "ol_medulla_intrinsic",
+            "side": "right",
+            "firing_rate_hz": 342.2,
+            "std_hz": 1.135,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940620008758,
+            "cell_type": "LPi13",
+            "canonical_alias": "",
+            "region_id": "ol_lobula_complex",
+            "side": "right",
+            "firing_rate_hz": 338.2,
+            "std_hz": 2.201,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN2_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aBN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 30.4,
+            "std": 4.624,
+            "sem": 1.462,
+            "ci95_half": 3.308,
+            "ci95_low": 27.093,
+            "ci95_high": 33.708
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 42.0,
+            "std": 6.394,
+            "sem": 2.022,
+            "ci95_half": 4.574,
+            "ci95_low": 37.426,
+            "ci95_high": 46.574
+          },
+          "LC4_mean_hz": {
+            "mean": 0.031,
+            "std": 0.033,
+            "sem": 0.01,
+            "ci95_half": 0.024,
+            "ci95_low": 0.007,
+            "ci95_high": 0.054
+          },
+          "LC4_active_count": {
+            "mean": 1.1,
+            "std": 1.101,
+            "sem": 0.348,
+            "ci95_half": 0.787,
+            "ci95_low": 0.313,
+            "ci95_high": 1.887
+          },
+          "LPLC2_mean_hz": {
+            "mean": 4.858,
+            "std": 0.178,
+            "sem": 0.056,
+            "ci95_half": 0.127,
+            "ci95_low": 4.731,
+            "ci95_high": 4.986
+          },
+          "LPLC2_active_count": {
+            "mean": 59.0,
+            "std": 3.232,
+            "sem": 1.022,
+            "ci95_half": 2.312,
+            "ci95_low": 56.688,
+            "ci95_high": 61.312
+          }
+        }
+      }
+    },
+    {
+      "id": "olfactory_food_attraction",
+      "name_en": "Olfactory Food Attraction (AL -> MB & Lateral Horn)",
+      "name_pt": "Atração Olfativa a Alimento (AL -> MB & Corno Lateral)",
+      "description_pt": "Estimulação a 150 Hz dos 365 receptores olfativos de atração alimentar (ORN_DM1/DM2/DM4/VA2/VM2/VM5d/DP1m), bifurcando do Lobo Antenal para o Corpo Cogumelo e Corno Lateral.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "olf_sensory_receptors"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 150.0,
+        "stimulated_neuron_count": 365,
+        "criteria": "365 food-attraction ORNs (ORN_DM1, ORN_DM2, ORN_DM4, ORN_VA2, ORN_VM2, ORN_VM5d, ORN_DP1m) at 150 Hz",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 460503.8,
+        "total_spikes_ci95_half": 204.2,
+        "total_active_neurons_mean": 10534.6,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 0.0,
+          "aDN2_hz": 0.0,
+          "aBN1_hz": 0.0,
+          "DNp01_giant_fiber_mean_hz": 0.0,
+          "DNp01_giant_fiber_max_hz": 0.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.1614,
+            "std_hz": 0.0028,
+            "ci95_half_hz": 0.002,
+            "active_frac": 0.00461,
+            "peak_hz": 0.5184,
+            "onset_ms": 24.0,
+            "norm": 0.02967
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 1.9515,
+            "std_hz": 0.0072,
+            "ci95_half_hz": 0.0052,
+            "active_frac": 0.04808,
+            "peak_hz": 3.3349,
+            "onset_ms": 10.0,
+            "norm": 0.21461
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 4.1378,
+            "std_hz": 0.0134,
+            "ci95_half_hz": 0.0096,
+            "active_frac": 0.09675,
+            "peak_hz": 6.659,
+            "onset_ms": 12.0,
+            "norm": 0.32453
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 9.4957,
+            "std_hz": 0.0205,
+            "ci95_half_hz": 0.0147,
+            "active_frac": 0.16051,
+            "peak_hz": 11.0023,
+            "onset_ms": 8.0,
+            "norm": 0.46618
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 6.7453,
+            "std_hz": 0.0095,
+            "ci95_half_hz": 0.0068,
+            "active_frac": 0.11909,
+            "peak_hz": 8.1539,
+            "onset_ms": 10.0,
+            "norm": 0.40592
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.5307,
+            "std_hz": 0.053,
+            "ci95_half_hz": 0.0379,
+            "active_frac": 0.04811,
+            "peak_hz": 2.4537,
+            "onset_ms": 50.0,
+            "norm": 0.08442
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 1.696,
+            "std_hz": 0.0291,
+            "ci95_half_hz": 0.0208,
+            "active_frac": 0.05319,
+            "peak_hz": 2.6654,
+            "onset_ms": 18.0,
+            "norm": 0.19666
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 64.5236,
+            "std_hz": 0.0667,
+            "ci95_half_hz": 0.0477,
+            "active_frac": 0.65045,
+            "peak_hz": 79.5522,
+            "onset_ms": 14.0,
+            "norm": 0.82934
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 67.1335,
+            "std_hz": 0.0552,
+            "ci95_half_hz": 0.0395,
+            "active_frac": 0.75849,
+            "peak_hz": 73.4499,
+            "onset_ms": 12.0,
+            "norm": 0.83709
+          },
+          "mb_output_neurons": {
+            "mean_hz": 153.8375,
+            "std_hz": 0.1261,
+            "ci95_half_hz": 0.0902,
+            "active_frac": 0.77187,
+            "peak_hz": 184.375,
+            "onset_ms": 16.0,
+            "norm": 0.99987
+          },
+          "ol_lamina": {
+            "mean_hz": 0.1666,
+            "std_hz": 0.0123,
+            "ci95_half_hz": 0.0088,
+            "active_frac": 0.01354,
+            "peak_hz": 0.4993,
+            "onset_ms": 78.0,
+            "norm": 0.03056
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0307,
+            "std_hz": 0.0009,
+            "ci95_half_hz": 0.0006,
+            "active_frac": 0.00114,
+            "peak_hz": 0.0996,
+            "onset_ms": 30.0,
+            "norm": 0.006
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0313,
+            "std_hz": 0.0011,
+            "ci95_half_hz": 0.0008,
+            "active_frac": 0.00197,
+            "peak_hz": 0.1406,
+            "onset_ms": 32.0,
+            "norm": 0.00611
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0003,
+            "std_hz": 0.0001,
+            "ci95_half_hz": 0.0,
+            "active_frac": 3e-05,
+            "peak_hz": 0.0035,
+            "onset_ms": null,
+            "norm": 6e-05
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 153.9421,
+            "std_hz": 0.0909,
+            "ci95_half_hz": 0.065,
+            "active_frac": 0.85927,
+            "peak_hz": 168.2409,
+            "onset_ms": 4.0,
+            "norm": 1.0
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 73.5374,
+            "std_hz": 0.0657,
+            "ci95_half_hz": 0.047,
+            "active_frac": 0.72757,
+            "peak_hz": 82.3273,
+            "onset_ms": 6.0,
+            "norm": 0.8549
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 37.0908,
+            "std_hz": 0.1311,
+            "ci95_half_hz": 0.0938,
+            "active_frac": 0.44047,
+            "peak_hz": 41.0369,
+            "onset_ms": 0.0,
+            "norm": 0.72178
+          },
+          "out_descending": {
+            "mean_hz": 6.1487,
+            "std_hz": 0.046,
+            "ci95_half_hz": 0.0329,
+            "active_frac": 0.13672,
+            "peak_hz": 10.7775,
+            "onset_ms": 10.0,
+            "norm": 0.39003
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 1.1964,
+            "std_hz": 0.0381,
+            "ci95_half_hz": 0.0273,
+            "active_frac": 0.05455,
+            "peak_hz": 4.0909,
+            "onset_ms": 34.0,
+            "norm": 0.15602
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 3.8046,
+            "std_hz": 0.0326,
+            "ci95_half_hz": 0.0233,
+            "active_frac": 0.10344,
+            "peak_hz": 6.2977,
+            "onset_ms": 20.0,
+            "norm": 0.31123
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0682,
+            "std_hz": 0.0013,
+            "ci95_half_hz": 0.001,
+            "active_frac": 0.00296,
+            "peak_hz": 0.1815,
+            "onset_ms": 18.0,
+            "norm": 0.01308
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.1964,
+            "std_hz": 0.0038,
+            "ci95_half_hz": 0.0027,
+            "active_frac": 0.00637,
+            "peak_hz": 0.4152,
+            "onset_ms": 16.0,
+            "norm": 0.03556
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Driving 365 food-attractive ORNs at 150 Hz activates the Antennal Lobe and bifurcates cleanly into the Mushroom Body (associative Kenyon cells) and Lateral Horn (innate attraction).",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940623636701,
+            "cell_type": "il3LN6",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "right",
+            "firing_rate_hz": 414.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940623000858,
+            "cell_type": "lLN2F_b",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 414.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940632403986,
+            "cell_type": "il3LN6",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 414.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940632795532,
+            "cell_type": "lLN2F_b",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 414.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940618308825,
+            "cell_type": "DP1m_adPN",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 412.8,
+            "std_hz": 1.033,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940622726271,
+            "cell_type": "DP1m_adPN",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "right",
+            "firing_rate_hz": 412.6,
+            "std_hz": 0.966,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940609282825,
+            "cell_type": "lLN2F_b",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "right",
+            "firing_rate_hz": 412.2,
+            "std_hz": 1.135,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940633938349,
+            "cell_type": "lLN1_bc",
+            "canonical_alias": "",
+            "region_id": "olf_antennal_lobe",
+            "side": "left",
+            "firing_rate_hz": 412.0,
+            "std_hz": 0.0,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN2_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aBN1_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "antennal_grooming",
+      "name_en": "Antennal Grooming Circuit (JON -> aBN1 -> aDN1/aDN2)",
+      "name_pt": "Limpeza Antenal Mecanossensorial (JON -> aBN1 -> aDN1/2)",
+      "description_pt": "Estimulação a 180 Hz dos 145 mecanorreceptores antenais do Órgão de Johnston (JON-CE, JON-F, JON-D_m de Shiu et al. Fig. 5b), recrutando o circuito aBN1 -> aDN1/aDN2.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "sens_mechano_auditory"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 180.0,
+        "stimulated_neuron_count": 145,
+        "criteria": "145 Shiu et al. (2024, Nature Fig. 5b) Johnston's Organ grooming neurons (JON-CE, JON-F, JON-D_m) at 180 Hz",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 17775.8,
+        "total_spikes_ci95_half": 110.6,
+        "total_active_neurons_mean": 534.2,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 21.8,
+          "aDN2_hz": 21.8,
+          "aBN1_hz": 51.0,
+          "DNp01_giant_fiber_mean_hz": 0.0,
+          "DNp01_giant_fiber_max_hz": 0.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.2645,
+            "std_hz": 0.0102,
+            "ci95_half_hz": 0.0073,
+            "active_frac": 0.00876,
+            "peak_hz": 0.5472,
+            "onset_ms": 10.0,
+            "norm": 0.10014
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 1.1823,
+            "std_hz": 0.0281,
+            "ci95_half_hz": 0.0201,
+            "active_frac": 0.03593,
+            "peak_hz": 1.6793,
+            "onset_ms": 6.0,
+            "norm": 0.33301
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.1042,
+            "std_hz": 0.0112,
+            "ci95_half_hz": 0.008,
+            "active_frac": 0.00918,
+            "peak_hz": 0.287,
+            "onset_ms": 6.0,
+            "norm": 0.0423
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.0377,
+            "std_hz": 0.0018,
+            "ci95_half_hz": 0.0013,
+            "active_frac": 0.00163,
+            "peak_hz": 0.1266,
+            "onset_ms": 10.0,
+            "norm": 0.01579
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.1477,
+            "std_hz": 0.0075,
+            "ci95_half_hz": 0.0054,
+            "active_frac": 0.01006,
+            "peak_hz": 0.2861,
+            "onset_ms": 10.0,
+            "norm": 0.05879
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0187,
+            "std_hz": 0.0018,
+            "ci95_half_hz": 0.0013,
+            "active_frac": 0.00066,
+            "peak_hz": 0.0553,
+            "onset_ms": 184.0,
+            "norm": 0.00791
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0027,
+            "std_hz": 0.0004,
+            "ci95_half_hz": 0.0003,
+            "active_frac": 0.00017,
+            "peak_hz": 0.0133,
+            "onset_ms": null,
+            "norm": 0.00115
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1e-05,
+            "peak_hz": 0.0017,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.1634,
+            "std_hz": 0.0048,
+            "ci95_half_hz": 0.0034,
+            "active_frac": 0.00433,
+            "peak_hz": 0.3466,
+            "onset_ms": 10.0,
+            "norm": 0.06458
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.008,
+            "std_hz": 0.0026,
+            "ci95_half_hz": 0.0018,
+            "active_frac": 0.00075,
+            "peak_hz": 0.0622,
+            "onset_ms": 76.0,
+            "norm": 0.0034
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 1.2881,
+            "std_hz": 0.0604,
+            "ci95_half_hz": 0.0432,
+            "active_frac": 0.06782,
+            "peak_hz": 2.0015,
+            "onset_ms": 4.0,
+            "norm": 0.35322
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 0.9164,
+            "std_hz": 0.055,
+            "ci95_half_hz": 0.0394,
+            "active_frac": 0.02182,
+            "peak_hz": 3.1818,
+            "onset_ms": 6.0,
+            "norm": 0.27757
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 9.4164,
+            "std_hz": 0.0422,
+            "ci95_half_hz": 0.0302,
+            "active_frac": 0.05221,
+            "peak_hz": 10.5329,
+            "onset_ms": 0.0,
+            "norm": 1.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.266,
+            "std_hz": 0.0247,
+            "ci95_half_hz": 0.0177,
+            "active_frac": 0.01336,
+            "peak_hz": 0.8588,
+            "onset_ms": 14.0,
+            "norm": 0.10065
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0007,
+            "std_hz": 0.0004,
+            "ci95_half_hz": 0.0003,
+            "active_frac": 0.00018,
+            "peak_hz": 0.0182,
+            "onset_ms": null,
+            "norm": 0.0003
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.027,
+            "std_hz": 0.0031,
+            "ci95_half_hz": 0.0022,
+            "active_frac": 0.00198,
+            "peak_hz": 0.1582,
+            "onset_ms": 50.0,
+            "norm": 0.01137
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Activating 145 Johnston's Organ grooming neurons (JON-CE, JON-F, JON-D_m) at 180 Hz recruits antennal grooming command interneuron aBN1 and descending neurons aDN1 and aDN2.",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940631706107,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 191.4,
+            "std_hz": 1.897,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940627454730,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 175.8,
+            "std_hz": 1.751,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940615541810,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 162.8,
+            "std_hz": 1.932,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940629584887,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 138.8,
+            "std_hz": 2.348,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940644473760,
+            "cell_type": "DNg84",
+            "canonical_alias": "",
+            "region_id": "out_descending",
+            "side": "left",
+            "firing_rate_hz": 128.8,
+            "std_hz": 4.022,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940621552767,
+            "cell_type": "CB3912",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 123.4,
+            "std_hz": 3.273,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940622318599,
+            "cell_type": "CB0307",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 121.4,
+            "std_hz": 3.658,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940620096238,
+            "cell_type": "SAD076",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 107.0,
+            "std_hz": 3.3,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 21.8,
+            "std": 3.048,
+            "sem": 0.964,
+            "ci95_half": 2.18,
+            "ci95_low": 19.62,
+            "ci95_high": 23.98
+          },
+          "aDN2_hz": {
+            "mean": 21.8,
+            "std": 3.048,
+            "sem": 0.964,
+            "ci95_half": 2.18,
+            "ci95_low": 19.62,
+            "ci95_high": 23.98
+          },
+          "aBN1_hz": {
+            "mean": 51.0,
+            "std": 4.922,
+            "sem": 1.556,
+            "ci95_half": 3.521,
+            "ci95_low": 47.479,
+            "ci95_high": 54.521
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "auditory_wind_navigation",
+      "name_en": "Courtship Audition & Wind Navigation (JO-A..E -> AMMC/CX)",
+      "name_pt": "Audição de Cortejo e Navegação por Vento (JO-A..E -> AMMC/CX)",
+      "description_pt": "Estimulação a 150 Hz de 844 neurônios mecanossensoriais auditivos (JO-A/B) e de vento/gravidade (JO-C/D/E), propagando para o protocérebro ventrolateral e complexo central.",
+      "experiment_type": "stimulation",
+      "stimulated_regions": [
+        "sens_mechano_auditory"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 150.0,
+        "stimulated_neuron_count": 844,
+        "criteria": "844 auditory (JO-A*, JO-B*) and wind/gravity (JO-C*, JO-D*, JO-E*) mechanosensory neurons at 150 Hz",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 73976.7,
+        "total_spikes_ci95_half": 225.0,
+        "total_active_neurons_mean": 1508.7,
+        "canonical_markers": {
+          "MN9_hz": 0.0,
+          "aDN1_hz": 27.2,
+          "aDN2_hz": 28.0,
+          "aBN1_hz": 63.0,
+          "DNp01_giant_fiber_mean_hz": 28.0,
+          "DNp01_giant_fiber_max_hz": 56.0,
+          "LC4_mean_hz": 0.0,
+          "LC4_active_count": 0,
+          "LPLC2_mean_hz": 0.0,
+          "LPLC2_active_count": 0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.0561,
+            "std_hz": 0.0033,
+            "ci95_half_hz": 0.0023,
+            "active_frac": 0.00386,
+            "peak_hz": 0.2592,
+            "onset_ms": 16.0,
+            "norm": 0.01421
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 3.243,
+            "std_hz": 0.0331,
+            "ci95_half_hz": 0.0237,
+            "active_frac": 0.07895,
+            "peak_hz": 4.3638,
+            "onset_ms": 6.0,
+            "norm": 0.37627
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.3691,
+            "std_hz": 0.0134,
+            "ci95_half_hz": 0.0096,
+            "active_frac": 0.01538,
+            "peak_hz": 0.6506,
+            "onset_ms": 4.0,
+            "norm": 0.08179
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.1181,
+            "std_hz": 0.0031,
+            "ci95_half_hz": 0.0022,
+            "active_frac": 0.00332,
+            "peak_hz": 0.2732,
+            "onset_ms": 6.0,
+            "norm": 0.02906
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.2577,
+            "std_hz": 0.0089,
+            "ci95_half_hz": 0.0063,
+            "active_frac": 0.01283,
+            "peak_hz": 0.5195,
+            "onset_ms": 6.0,
+            "norm": 0.05969
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0319,
+            "std_hz": 0.0044,
+            "ci95_half_hz": 0.0031,
+            "active_frac": 0.00306,
+            "peak_hz": 0.2451,
+            "onset_ms": 54.0,
+            "norm": 0.00818
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0335,
+            "std_hz": 0.0022,
+            "ci95_half_hz": 0.0016,
+            "active_frac": 0.00194,
+            "peak_hz": 0.083,
+            "onset_ms": 32.0,
+            "norm": 0.00858
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.008,
+            "std_hz": 0.0012,
+            "ci95_half_hz": 0.0008,
+            "active_frac": 0.00078,
+            "peak_hz": 0.0265,
+            "onset_ms": null,
+            "norm": 0.00207
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0002,
+            "std_hz": 0.0001,
+            "ci95_half_hz": 0.0,
+            "active_frac": 7e-05,
+            "peak_hz": 0.0035,
+            "onset_ms": null,
+            "norm": 5e-05
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0004,
+            "std_hz": 0.0003,
+            "ci95_half_hz": 0.0002,
+            "active_frac": 0.00011,
+            "peak_hz": 0.0066,
+            "onset_ms": null,
+            "norm": 0.0001
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.2031,
+            "std_hz": 0.0077,
+            "ci95_half_hz": 0.0055,
+            "active_frac": 0.0039,
+            "peak_hz": 0.5199,
+            "onset_ms": 8.0,
+            "norm": 0.04814
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.0001,
+            "std_hz": 0.0004,
+            "ci95_half_hz": 0.0003,
+            "active_frac": 6e-05,
+            "peak_hz": 0.0311,
+            "onset_ms": null,
+            "norm": 3e-05
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 2.1818,
+            "std_hz": 0.0657,
+            "ci95_half_hz": 0.047,
+            "active_frac": 0.08037,
+            "peak_hz": 3.5412,
+            "onset_ms": 4.0,
+            "norm": 0.30134
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 0.1927,
+            "std_hz": 0.023,
+            "ci95_half_hz": 0.0165,
+            "active_frac": 0.02,
+            "peak_hz": 1.3636,
+            "onset_ms": 50.0,
+            "norm": 0.04588
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 45.5737,
+            "std_hz": 0.1664,
+            "ci95_half_hz": 0.119,
+            "active_frac": 0.30393,
+            "peak_hz": 48.8657,
+            "onset_ms": 0.0,
+            "norm": 1.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.5447,
+            "std_hz": 0.0182,
+            "ci95_half_hz": 0.013,
+            "active_frac": 0.02863,
+            "peak_hz": 1.5267,
+            "onset_ms": 10.0,
+            "norm": 0.11321
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.0529,
+            "std_hz": 0.0034,
+            "ci95_half_hz": 0.0024,
+            "active_frac": 0.00308,
+            "peak_hz": 0.1779,
+            "onset_ms": 30.0,
+            "norm": 0.01342
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Activating 844 auditory (JO-A/B) and wind/gravity (JO-C/D/E) mechanosensory neurons at 150 Hz drives strong ventrolateral protocerebrum (AMMC/WED) and descending motor responses.",
+        "top_downstream_neurons": [
+          {
+            "root_id": 720575940642428557,
+            "cell_type": "CB1038b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 158.0,
+            "std_hz": 4.714,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940626555440,
+            "cell_type": "CB0478",
+            "canonical_alias": "",
+            "region_id": "cb_inferior_posterior_central",
+            "side": "right",
+            "firing_rate_hz": 155.8,
+            "std_hz": 4.849,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940607761244,
+            "cell_type": "DNg29",
+            "canonical_alias": "",
+            "region_id": "out_descending",
+            "side": "right",
+            "firing_rate_hz": 153.6,
+            "std_hz": 4.088,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940626592387,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 143.6,
+            "std_hz": 2.633,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940631706107,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 142.0,
+            "std_hz": 3.528,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940615541810,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 136.0,
+            "std_hz": 4.11,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940629584887,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "left",
+            "firing_rate_hz": 131.8,
+            "std_hz": 2.201,
+            "is_stimulated": false
+          },
+          {
+            "root_id": 720575940638149865,
+            "cell_type": "CB1231b",
+            "canonical_alias": "",
+            "region_id": "cb_gnathal_sez",
+            "side": "right",
+            "firing_rate_hz": 126.4,
+            "std_hz": 2.633,
+            "is_stimulated": false
+          }
+        ],
+        "canonical_markers_ci95": {
+          "MN9_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "aDN1_hz": {
+            "mean": 27.2,
+            "std": 2.348,
+            "sem": 0.742,
+            "ci95_half": 1.679,
+            "ci95_low": 25.521,
+            "ci95_high": 28.879
+          },
+          "aDN2_hz": {
+            "mean": 28.0,
+            "std": 1.886,
+            "sem": 0.596,
+            "ci95_half": 1.349,
+            "ci95_low": 26.651,
+            "ci95_high": 29.349
+          },
+          "aBN1_hz": {
+            "mean": 63.0,
+            "std": 2.539,
+            "sem": 0.803,
+            "ci95_half": 1.816,
+            "ci95_low": 61.184,
+            "ci95_high": 64.816
+          },
+          "DNp01_giant_fiber_mean_hz": {
+            "mean": 28.0,
+            "std": 1.155,
+            "sem": 0.365,
+            "ci95_half": 0.826,
+            "ci95_low": 27.174,
+            "ci95_high": 28.826
+          },
+          "DNp01_giant_fiber_max_hz": {
+            "mean": 56.0,
+            "std": 2.309,
+            "sem": 0.73,
+            "ci95_half": 1.652,
+            "ci95_low": 54.348,
+            "ci95_high": 57.652
+          },
+          "LC4_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LC4_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_mean_hz": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          },
+          "LPLC2_active_count": {
+            "mean": 0.0,
+            "std": 0.0,
+            "sem": 0.0,
+            "ci95_half": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "virtual_lesions_ablation",
+      "name_en": "Virtual Lesions & Causal Synaptic Ablation (3 Bottlenecks)",
+      "name_pt": "Lesões Virtuais e Ablação Sináptica Causal (3 Gargalos)",
+      "description_pt": "Silenciamento causal das sinapses eferentes de 3 gargalos anatômicos (vp_lobula_columnar, olf_antennal_lobe e cb_gnathal_sez) para verificar abolição das vias visuais (DNp01), olfativas (MB/LH) e alimentares (MN9).",
+      "experiment_type": "ablation",
+      "stimulated_regions": [
+        "vp_lobula_columnar",
+        "olf_antennal_lobe",
+        "cb_gnathal_sez"
+      ],
+      "recorded_regions": [
+        "cb_ascending_interneurons",
+        "cb_gnathal_sez",
+        "cb_inferior_posterior_central",
+        "cb_superior_protocerebrum",
+        "cb_ventrolateral_protocerebrum",
+        "chemo_gustatory_sensory",
+        "cx_anterior_visual_tubu",
+        "cx_columnar_compass",
+        "cx_ring_tangential",
+        "mb_dopaminergic_modulatory",
+        "mb_kenyon_cells",
+        "mb_output_neurons",
+        "ol_lamina",
+        "ol_lobula_complex",
+        "ol_medulla_intrinsic",
+        "ol_medulla_lobula",
+        "ol_medulla_lobula_plate",
+        "ol_visual_sensory",
+        "olf_antennal_lobe",
+        "olf_lateral_horn",
+        "olf_sensory_receptors",
+        "out_descending",
+        "out_endocrine",
+        "out_motor",
+        "sens_ascending_body",
+        "sens_mechano_auditory",
+        "vc_visual_centrifugal",
+        "vp_lobula_columnar",
+        "vp_medulla_anterior_optic"
+      ],
+      "stimulus_protocol": {
+        "rate_hz": 0.0,
+        "stimulated_neuron_count": 10891,
+        "criteria": "3 causal silencing lesions (outgoing synapses = 0 mV, n=10 seeds): vp_lobula_columnar, olf_antennal_lobe, cb_gnathal_sez",
+        "duration_ms": 500.0,
+        "dt_ms": 0.2,
+        "n_trials": 10,
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      "timeseries_file": null,
+      "metrics": {
+        "total_spikes_mean": 0.0,
+        "total_active_neurons_mean": 0.0,
+        "canonical_markers": {
+          "DNp01_lesion_a_drop_pct": 100.0,
+          "DNp01_lesion_a_drop_ci95_half": 0.0,
+          "MB_KC_lesion_b_drop_pct": 100.0,
+          "MB_KC_lesion_b_drop_ci95_half": 0.0,
+          "LH_lesion_b_drop_pct": 99.98,
+          "LH_lesion_b_drop_ci95_half": 0.0,
+          "MN9_lesion_c_drop_pct": 100.0,
+          "MN9_lesion_c_drop_ci95_half": 0.0
+        },
+        "region_activity": {
+          "cb_ascending_interneurons": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cb_gnathal_sez": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "cb_inferior_posterior_central": {
+            "mean_hz": 0.5236,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.02,
+            "active_frac": 0.4591,
+            "peak_hz": 0.9681,
+            "onset_ms": null,
+            "norm": 0.4591
+          },
+          "cb_superior_protocerebrum": {
+            "mean_hz": 0.0007,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0003,
+            "active_frac": 0.125,
+            "peak_hz": 0.0008,
+            "onset_ms": null,
+            "norm": 0.125
+          },
+          "cb_ventrolateral_protocerebrum": {
+            "mean_hz": 0.1172,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0138,
+            "active_frac": 0.7728,
+            "peak_hz": 0.5158,
+            "onset_ms": null,
+            "norm": 0.7728
+          },
+          "chemo_gustatory_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_anterior_visual_tubu": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_columnar_compass": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "cx_ring_tangential": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_dopaminergic_modulatory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "mb_kenyon_cells": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 67.1335,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "mb_output_neurons": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 153.8375,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "ol_lamina": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_lobula_complex": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_intrinsic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_medulla_lobula_plate": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "ol_visual_sensory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "olf_antennal_lobe": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "olf_lateral_horn": {
+            "mean_hz": 0.0127,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0004,
+            "active_frac": 0.9998,
+            "peak_hz": 73.5374,
+            "onset_ms": null,
+            "norm": 0.9998
+          },
+          "olf_sensory_receptors": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_descending": {
+            "mean_hz": 0.3072,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0036,
+            "active_frac": 0.801,
+            "peak_hz": 1.544,
+            "onset_ms": null,
+            "norm": 0.801
+          },
+          "out_endocrine": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "out_motor": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 19.5291,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "sens_ascending_body": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "sens_mechano_auditory": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vc_visual_centrifugal": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          },
+          "vp_lobula_columnar": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 1.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 1.0
+          },
+          "vp_medulla_anterior_optic": {
+            "mean_hz": 0.0,
+            "std_hz": 0.0,
+            "ci95_half_hz": 0.0,
+            "active_frac": 0.0,
+            "peak_hz": 0.0,
+            "onset_ms": null,
+            "norm": 0.0
+          }
+        }
+      },
+      "extra": {
+        "biological_hypothesis_en": "Silencing anatomical bottlenecks (vp_lobula_columnar, olf_antennal_lobe, cb_gnathal_sez) causally abolishes or strongly attenuates downstream visual escape (DNp01), olfactory associative/innate (MB/LH), and proboscis motor (MN9) responses.",
+        "top_downstream_neurons": [],
+        "lesions": [
+          {
+            "id": "lesion_a_optic_central_bridge",
+            "name_pt": "Lesão A: Silenciamento da Ponte Óptico-Central (vp_lobula_columnar)",
+            "name_en": "Lesion A: Optic-to-Central Bridge Silencing (vp_lobula_columnar)",
+            "base_scenario_id": "visual_looming_escape",
+            "silenced_region": "vp_lobula_columnar",
+            "silenced_neuron_count": 5509,
+            "downstream_effects": {
+              "cb_ventrolateral_protocerebrum": {
+                "pre_lesion_hz": 0.5158,
+                "pre_lesion_ci95_half_hz": 0.0258,
+                "post_lesion_hz": 0.1172,
+                "post_lesion_ci95_half_hz": 0.0138,
+                "reduction_pct": 77.28,
+                "reduction_pct_std": 2.98,
+                "reduction_pct_ci95_half": 2.13
+              },
+              "out_descending": {
+                "pre_lesion_hz": 2.6239,
+                "pre_lesion_ci95_half_hz": 0.0991,
+                "post_lesion_hz": 1.4191,
+                "post_lesion_ci95_half_hz": 0.0369,
+                "reduction_pct": 45.92,
+                "reduction_pct_std": 2.53,
+                "reduction_pct_ci95_half": 1.81
+              },
+              "cb_superior_protocerebrum": {
+                "pre_lesion_hz": 0.0161,
+                "pre_lesion_ci95_half_hz": 0.0014,
+                "post_lesion_hz": 0.004,
+                "post_lesion_ci95_half_hz": 0.0005,
+                "reduction_pct": 75.16,
+                "reduction_pct_std": 3.17,
+                "reduction_pct_ci95_half": 2.27
+              },
+              "cb_inferior_posterior_central": {
+                "pre_lesion_hz": 0.9681,
+                "pre_lesion_ci95_half_hz": 0.0451,
+                "post_lesion_hz": 0.5236,
+                "post_lesion_ci95_half_hz": 0.02,
+                "reduction_pct": 45.91,
+                "reduction_pct_std": 3.38,
+                "reduction_pct_ci95_half": 2.42
+              }
+            },
+            "canonical_neuron_effects": {
+              "DNp01_giant_fiber_max_hz": {
+                "pre_lesion_hz": 42.0,
+                "pre_lesion_ci95_half_hz": 4.5743,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              },
+              "DNp01_giant_fiber_mean_hz": {
+                "pre_lesion_hz": 30.4,
+                "pre_lesion_ci95_half_hz": 3.3075,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              }
+            }
+          },
+          {
+            "id": "lesion_b_antennal_lobe_relay",
+            "name_pt": "Lesão B: Silenciamento do Relé do Lobo Antenal (olf_antennal_lobe)",
+            "name_en": "Lesion B: Antennal Lobe Relay Silencing (olf_antennal_lobe)",
+            "base_scenario_id": "olfactory_food_attraction",
+            "silenced_region": "olf_antennal_lobe",
+            "silenced_neuron_count": 1154,
+            "downstream_effects": {
+              "mb_kenyon_cells": {
+                "pre_lesion_hz": 67.1335,
+                "pre_lesion_ci95_half_hz": 0.0395,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              },
+              "olf_lateral_horn": {
+                "pre_lesion_hz": 73.5374,
+                "pre_lesion_ci95_half_hz": 0.047,
+                "post_lesion_hz": 0.0127,
+                "post_lesion_ci95_half_hz": 0.0004,
+                "reduction_pct": 99.98,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              },
+              "mb_output_neurons": {
+                "pre_lesion_hz": 153.8375,
+                "pre_lesion_ci95_half_hz": 0.0902,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              },
+              "cb_superior_protocerebrum": {
+                "pre_lesion_hz": 9.4957,
+                "pre_lesion_ci95_half_hz": 0.0147,
+                "post_lesion_hz": 0.0118,
+                "post_lesion_ci95_half_hz": 0.0001,
+                "reduction_pct": 99.88,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              }
+            },
+            "canonical_neuron_effects": {}
+          },
+          {
+            "id": "lesion_c_sez_feeding_hub",
+            "name_pt": "Lesão C: Silenciamento do Hub Alimentar da SEZ (cb_gnathal_sez)",
+            "name_en": "Lesion C: SEZ Feeding Hub Silencing (cb_gnathal_sez)",
+            "base_scenario_id": "sugar_feeding_per",
+            "silenced_region": "cb_gnathal_sez",
+            "silenced_neuron_count": 4228,
+            "downstream_effects": {
+              "out_motor": {
+                "pre_lesion_hz": 19.5291,
+                "pre_lesion_ci95_half_hz": 0.6122,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              },
+              "out_descending": {
+                "pre_lesion_hz": 1.544,
+                "pre_lesion_ci95_half_hz": 0.0387,
+                "post_lesion_hz": 0.3072,
+                "post_lesion_ci95_half_hz": 0.0036,
+                "reduction_pct": 80.1,
+                "reduction_pct_std": 0.8,
+                "reduction_pct_ci95_half": 0.57
+              },
+              "cb_superior_protocerebrum": {
+                "pre_lesion_hz": 0.0008,
+                "pre_lesion_ci95_half_hz": 0.0002,
+                "post_lesion_hz": 0.0007,
+                "post_lesion_ci95_half_hz": 0.0003,
+                "reduction_pct": 12.5,
+                "reduction_pct_std": 85.36,
+                "reduction_pct_ci95_half": 61.06
+              }
+            },
+            "canonical_neuron_effects": {
+              "MN9_hz": {
+                "pre_lesion_hz": 99.2,
+                "pre_lesion_ci95_half_hz": 3.6445,
+                "post_lesion_hz": 0.0,
+                "post_lesion_ci95_half_hz": 0.0,
+                "reduction_pct": 100.0,
+                "reduction_pct_std": 0.0,
+                "reduction_pct_ci95_half": 0.0
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "sensitivity_summary": {
+    "n_trials": 5,
+    "summary": {
+      "dt_convergence_mean_pearson_r": 0.99978,
+      "dt_convergence_min_pearson_r": 0.99933,
+      "dt_convergence_mean_mae_hz": 0.0585,
+      "w_syn_minus20pct_mean_pearson_r": 0.99307,
+      "w_syn_plus20pct_mean_pearson_r": 0.98111
+    },
+    "dt_convergence": {
+      "sugar_feeding_per": {
+        "pearson_r": 0.99962,
+        "mae_hz": 0.0382
+      },
+      "bitter_co_stimulation": {
+        "pearson_r": 0.99933,
+        "mae_hz": 0.0393
+      },
+      "visual_looming_escape": {
+        "pearson_r": 1.0,
+        "mae_hz": 0.0126
+      },
+      "olfactory_food_attraction": {
+        "pearson_r": 0.99997,
+        "mae_hz": 0.1989
+      },
+      "antennal_grooming": {
+        "pearson_r": 1.0,
+        "mae_hz": 0.0034
+      }
+    },
+    "w_syn_sweep_pearson_r": {
+      "sugar_feeding_per": {
+        "minus20pct": 0.98683,
+        "plus20pct": 0.99536
+      },
+      "bitter_co_stimulation": {
+        "minus20pct": 0.98685,
+        "plus20pct": 0.98947
+      },
+      "visual_looming_escape": {
+        "minus20pct": 0.99987,
+        "plus20pct": 0.93213
+      },
+      "olfactory_food_attraction": {
+        "minus20pct": 0.99318,
+        "plus20pct": 0.99776
+      },
+      "antennal_grooming": {
+        "minus20pct": 0.99864,
+        "plus20pct": 0.99084
+      }
+    }
+  }
+}

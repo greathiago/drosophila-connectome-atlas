@@ -1,0 +1,2866 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_id": "male_cns_v1",
+  "binary_file": "meshes.bin",
+  "coordinate_frame": "threejs_dorsal_up_um",
+  "brain_center_um": [
+    -4.731,
+    183.684,
+    138.688
+  ],
+  "total_submeshes": 75,
+  "total_vertices": 51090,
+  "total_triangles": 101768,
+  "submeshes": [
+    {
+      "id": "ol_visual_sensory__left",
+      "region_id": "ol_visual_sensory",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#7DD3FC",
+      "neuron_count": 1737,
+      "vertex_count": 892,
+      "triangle_count": 1780,
+      "positions_byte_offset": 0,
+      "normals_byte_offset": 10704,
+      "indices_byte_offset": 21408,
+      "index_type": "uint32",
+      "centroid_um": [
+        -254.969,
+        294.006,
+        194.25
+      ],
+      "bbox_min_um": [
+        -372.421,
+        144.437,
+        72.302
+      ],
+      "bbox_max_um": [
+        -156.188,
+        401.467,
+        307.86
+      ],
+      "explode_dir": [
+        -0.8967,
+        0.3953,
+        0.1991
+      ],
+      "volume_um3": 2451155.99,
+      "surface_area_um2": 124895.24,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "ol_visual_sensory__right",
+      "region_id": "ol_visual_sensory",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#7DD3FC",
+      "neuron_count": 2372,
+      "vertex_count": 1113,
+      "triangle_count": 2228,
+      "positions_byte_offset": 42768,
+      "normals_byte_offset": 56124,
+      "indices_byte_offset": 69480,
+      "index_type": "uint32",
+      "centroid_um": [
+        258.322,
+        253.152,
+        206.805
+      ],
+      "bbox_min_um": [
+        151.532,
+        103.975,
+        74.477
+      ],
+      "bbox_max_um": [
+        369.554,
+        383.529,
+        318.956
+      ],
+      "explode_dir": [
+        0.9379,
+        0.2477,
+        0.2429
+      ],
+      "volume_um3": 3005692.79,
+      "surface_area_um2": 151994.18,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "ol_lamina__left",
+      "region_id": "ol_lamina",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#38BDF8",
+      "neuron_count": 6583,
+      "vertex_count": 522,
+      "triangle_count": 1040,
+      "positions_byte_offset": 96216,
+      "normals_byte_offset": 102480,
+      "indices_byte_offset": 108744,
+      "index_type": "uint32",
+      "centroid_um": [
+        -268.651,
+        239.908,
+        183.41
+      ],
+      "bbox_min_um": [
+        -371.821,
+        109.736,
+        55.637
+      ],
+      "bbox_max_um": [
+        -166.828,
+        382.312,
+        307.377
+      ],
+      "explode_dir": [
+        -0.9649,
+        0.2056,
+        0.1635
+      ],
+      "volume_um3": 5216874.2,
+      "surface_area_um2": 171884.7,
+      "pitch_um": 22.74,
+      "sigma_um": 28.43
+    },
+    {
+      "id": "ol_lamina__right",
+      "region_id": "ol_lamina",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#38BDF8",
+      "neuron_count": 6652,
+      "vertex_count": 454,
+      "triangle_count": 904,
+      "positions_byte_offset": 121224,
+      "normals_byte_offset": 126672,
+      "indices_byte_offset": 132120,
+      "index_type": "uint32",
+      "centroid_um": [
+        262.229,
+        219.764,
+        188.557
+      ],
+      "bbox_min_um": [
+        157.999,
+        93.642,
+        60.695
+      ],
+      "bbox_max_um": [
+        368.472,
+        362.32,
+        314.432
+      ],
+      "explode_dir": [
+        0.9744,
+        0.1317,
+        0.182
+      ],
+      "volume_um3": 5483361.25,
+      "surface_area_um2": 172601.89,
+      "pitch_um": 24.57,
+      "sigma_um": 30.72
+    },
+    {
+      "id": "ol_medulla_intrinsic__left",
+      "region_id": "ol_medulla_intrinsic",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#0284C7",
+      "neuron_count": 11098,
+      "vertex_count": 546,
+      "triangle_count": 1096,
+      "positions_byte_offset": 142968,
+      "normals_byte_offset": 149520,
+      "indices_byte_offset": 156072,
+      "index_type": "uint32",
+      "centroid_um": [
+        -270.3,
+        263.892,
+        194.729
+      ],
+      "bbox_min_um": [
+        -390.588,
+        120.537,
+        54.329
+      ],
+      "bbox_max_um": [
+        -142.668,
+        408.191,
+        325.326
+      ],
+      "explode_dir": [
+        -0.9383,
+        0.2834,
+        0.198
+      ],
+      "volume_um3": 5275980.95,
+      "surface_area_um2": 199844.71,
+      "pitch_um": 23.82,
+      "sigma_um": 29.77
+    },
+    {
+      "id": "ol_medulla_intrinsic__right",
+      "region_id": "ol_medulla_intrinsic",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#0284C7",
+      "neuron_count": 11175,
+      "vertex_count": 521,
+      "triangle_count": 1044,
+      "positions_byte_offset": 169224,
+      "normals_byte_offset": 175476,
+      "indices_byte_offset": 181728,
+      "index_type": "uint32",
+      "centroid_um": [
+        263.203,
+        245.62,
+        200.139
+      ],
+      "bbox_min_um": [
+        136.937,
+        95.457,
+        59.026
+      ],
+      "bbox_max_um": [
+        387.394,
+        394.394,
+        322.721
+      ],
+      "explode_dir": [
+        0.9509,
+        0.2198,
+        0.2181
+      ],
+      "volume_um3": 5340426.71,
+      "surface_area_um2": 202641.94,
+      "pitch_um": 24.4,
+      "sigma_um": 30.5
+    },
+    {
+      "id": "ol_medulla_lobula__left",
+      "region_id": "ol_medulla_lobula",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#0369A1",
+      "neuron_count": 17943,
+      "vertex_count": 595,
+      "triangle_count": 1192,
+      "positions_byte_offset": 194256,
+      "normals_byte_offset": 201396,
+      "indices_byte_offset": 208536,
+      "index_type": "uint32",
+      "centroid_um": [
+        -272.661,
+        250.259,
+        191.186
+      ],
+      "bbox_min_um": [
+        -392.286,
+        113.099,
+        55.952
+      ],
+      "bbox_max_um": [
+        -158.407,
+        404.375,
+        328.857
+      ],
+      "explode_dir": [
+        -0.9534,
+        0.2369,
+        0.1868
+      ],
+      "volume_um3": 5639038.02,
+      "surface_area_um2": 216244.62,
+      "pitch_um": 23.91,
+      "sigma_um": 29.89
+    },
+    {
+      "id": "ol_medulla_lobula__right",
+      "region_id": "ol_medulla_lobula",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#0369A1",
+      "neuron_count": 17992,
+      "vertex_count": 533,
+      "triangle_count": 1068,
+      "positions_byte_offset": 222840,
+      "normals_byte_offset": 229236,
+      "indices_byte_offset": 235632,
+      "index_type": "uint32",
+      "centroid_um": [
+        267.76,
+        229.634,
+        197.597
+      ],
+      "bbox_min_um": [
+        151.344,
+        93.165,
+        62.181
+      ],
+      "bbox_max_um": [
+        387.334,
+        385.76,
+        321.198
+      ],
+      "explode_dir": [
+        0.9644,
+        0.1626,
+        0.2085
+      ],
+      "volume_um3": 5016761.11,
+      "surface_area_um2": 205423.18,
+      "pitch_um": 24.35,
+      "sigma_um": 30.44
+    },
+    {
+      "id": "ol_medulla_lobula_plate__left",
+      "region_id": "ol_medulla_lobula_plate",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#0EA5E9",
+      "neuron_count": 3427,
+      "vertex_count": 343,
+      "triangle_count": 684,
+      "positions_byte_offset": 248448,
+      "normals_byte_offset": 252564,
+      "indices_byte_offset": 256680,
+      "index_type": "uint32",
+      "centroid_um": [
+        -221.536,
+        190.537,
+        127.443
+      ],
+      "bbox_min_um": [
+        -283.479,
+        118.94,
+        53.742
+      ],
+      "bbox_max_um": [
+        -156.15,
+        291.175,
+        211.019
+      ],
+      "explode_dir": [
+        -0.9982,
+        0.0315,
+        -0.0518
+      ],
+      "volume_um3": 886860.56,
+      "surface_area_um2": 54328.92,
+      "pitch_um": 15.93,
+      "sigma_um": 19.92
+    },
+    {
+      "id": "ol_medulla_lobula_plate__right",
+      "region_id": "ol_medulla_lobula_plate",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#0EA5E9",
+      "neuron_count": 3438,
+      "vertex_count": 328,
+      "triangle_count": 652,
+      "positions_byte_offset": 264888,
+      "normals_byte_offset": 268824,
+      "indices_byte_offset": 272760,
+      "index_type": "uint32",
+      "centroid_um": [
+        212.826,
+        178.833,
+        126.895
+      ],
+      "bbox_min_um": [
+        144.758,
+        105.767,
+        54.299
+      ],
+      "bbox_max_um": [
+        277.115,
+        279.157,
+        205.499
+      ],
+      "explode_dir": [
+        0.9983,
+        -0.0223,
+        -0.0541
+      ],
+      "volume_um3": 908321.11,
+      "surface_area_um2": 54311.49,
+      "pitch_um": 16.36,
+      "sigma_um": 20.45
+    },
+    {
+      "id": "ol_lobula_complex__left",
+      "region_id": "ol_lobula_complex",
+      "macro_lobe_id": "optic_lobe",
+      "side": "left",
+      "color_hex": "#075985",
+      "neuron_count": 5546,
+      "vertex_count": 322,
+      "triangle_count": 640,
+      "positions_byte_offset": 280584,
+      "normals_byte_offset": 284448,
+      "indices_byte_offset": 288312,
+      "index_type": "uint32",
+      "centroid_um": [
+        -206.112,
+        188.937,
+        145.39
+      ],
+      "bbox_min_um": [
+        -295.106,
+        105.881,
+        47.761
+      ],
+      "bbox_max_um": [
+        -102.653,
+        296.244,
+        248.937
+      ],
+      "explode_dir": [
+        -0.9991,
+        0.0261,
+        0.0333
+      ],
+      "volume_um3": 1599192.67,
+      "surface_area_um2": 83248.37,
+      "pitch_um": 20.41,
+      "sigma_um": 25.51
+    },
+    {
+      "id": "ol_lobula_complex__right",
+      "region_id": "ol_lobula_complex",
+      "macro_lobe_id": "optic_lobe",
+      "side": "right",
+      "color_hex": "#075985",
+      "neuron_count": 5530,
+      "vertex_count": 332,
+      "triangle_count": 660,
+      "positions_byte_offset": 295992,
+      "normals_byte_offset": 299976,
+      "indices_byte_offset": 303960,
+      "index_type": "uint32",
+      "centroid_um": [
+        197.384,
+        176.898,
+        144.696
+      ],
+      "bbox_min_um": [
+        93.045,
+        92.245,
+        49.445
+      ],
+      "bbox_max_um": [
+        289.176,
+        282.125,
+        249.521
+      ],
+      "explode_dir": [
+        0.999,
+        -0.0335,
+        0.0297
+      ],
+      "volume_um3": 1673578.97,
+      "surface_area_um2": 85382.89,
+      "pitch_um": 20.39,
+      "sigma_um": 25.48
+    },
+    {
+      "id": "vp_lobula_columnar__left",
+      "region_id": "vp_lobula_columnar",
+      "macro_lobe_id": "visual_pathways",
+      "side": "left",
+      "color_hex": "#22D3EE",
+      "neuron_count": 2974,
+      "vertex_count": 304,
+      "triangle_count": 604,
+      "positions_byte_offset": 311880,
+      "normals_byte_offset": 315528,
+      "indices_byte_offset": 319176,
+      "index_type": "uint32",
+      "centroid_um": [
+        -172.025,
+        270.109,
+        149.491
+      ],
+      "bbox_min_um": [
+        -237.94,
+        149.387,
+        53.127
+      ],
+      "bbox_max_um": [
+        -101.851,
+        377.182,
+        269.415
+      ],
+      "explode_dir": [
+        -0.887,
+        0.4582,
+        0.0573
+      ],
+      "volume_um3": 1438643.88,
+      "surface_area_um2": 89285.85,
+      "pitch_um": 21.73,
+      "sigma_um": 27.17
+    },
+    {
+      "id": "vp_lobula_columnar__right",
+      "region_id": "vp_lobula_columnar",
+      "macro_lobe_id": "visual_pathways",
+      "side": "right",
+      "color_hex": "#22D3EE",
+      "neuron_count": 3004,
+      "vertex_count": 303,
+      "triangle_count": 600,
+      "positions_byte_offset": 326424,
+      "normals_byte_offset": 330060,
+      "indices_byte_offset": 333696,
+      "index_type": "uint32",
+      "centroid_um": [
+        163.896,
+        258.819,
+        150.902
+      ],
+      "bbox_min_um": [
+        87.286,
+        140.468,
+        55.018
+      ],
+      "bbox_max_um": [
+        237.54,
+        364.408,
+        268.617
+      ],
+      "explode_dir": [
+        0.9114,
+        0.4061,
+        0.066
+      ],
+      "volume_um3": 1336390.16,
+      "surface_area_um2": 85199.58,
+      "pitch_um": 21.39,
+      "sigma_um": 26.74
+    },
+    {
+      "id": "vp_medulla_anterior_optic__left",
+      "region_id": "vp_medulla_anterior_optic",
+      "macro_lobe_id": "visual_pathways",
+      "side": "left",
+      "color_hex": "#06B6D4",
+      "neuron_count": 1616,
+      "vertex_count": 1256,
+      "triangle_count": 2508,
+      "positions_byte_offset": 340896,
+      "normals_byte_offset": 355968,
+      "indices_byte_offset": 371040,
+      "index_type": "uint32",
+      "centroid_um": [
+        -239.724,
+        271.638,
+        190.505
+      ],
+      "bbox_min_um": [
+        -371.212,
+        157.431,
+        46.125
+      ],
+      "bbox_max_um": [
+        -101.97,
+        387.65,
+        294.575
+      ],
+      "explode_dir": [
+        -0.9172,
+        0.3433,
+        0.2022
+      ],
+      "volume_um3": 3481673.8,
+      "surface_area_um2": 168077.18,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vp_medulla_anterior_optic__right",
+      "region_id": "vp_medulla_anterior_optic",
+      "macro_lobe_id": "visual_pathways",
+      "side": "right",
+      "color_hex": "#06B6D4",
+      "neuron_count": 1608,
+      "vertex_count": 1310,
+      "triangle_count": 2612,
+      "positions_byte_offset": 401136,
+      "normals_byte_offset": 416856,
+      "indices_byte_offset": 432576,
+      "index_type": "uint32",
+      "centroid_um": [
+        231.356,
+        253.524,
+        192.664
+      ],
+      "bbox_min_um": [
+        60.727,
+        125.412,
+        47.561
+      ],
+      "bbox_max_um": [
+        369.509,
+        370.226,
+        297.478
+      ],
+      "explode_dir": [
+        0.9367,
+        0.2771,
+        0.2141
+      ],
+      "volume_um3": 3620073.78,
+      "surface_area_um2": 174330.17,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vc_visual_centrifugal__left",
+      "region_id": "vc_visual_centrifugal",
+      "macro_lobe_id": "visual_pathways",
+      "side": "left",
+      "color_hex": "#67E8F9",
+      "neuron_count": 283,
+      "vertex_count": 1660,
+      "triangle_count": 3304,
+      "positions_byte_offset": 463920,
+      "normals_byte_offset": 483840,
+      "indices_byte_offset": 503760,
+      "index_type": "uint32",
+      "centroid_um": [
+        -98.13,
+        280.835,
+        165.503
+      ],
+      "bbox_min_um": [
+        -223.367,
+        151.952,
+        37.99
+      ],
+      "bbox_max_um": [
+        18.566,
+        407.26,
+        299.573
+      ],
+      "explode_dir": [
+        -0.6797,
+        0.707,
+        0.1952
+      ],
+      "volume_um3": 2323729.05,
+      "surface_area_um2": 156725.06,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vc_visual_centrifugal__right",
+      "region_id": "vc_visual_centrifugal",
+      "macro_lobe_id": "visual_pathways",
+      "side": "right",
+      "color_hex": "#67E8F9",
+      "neuron_count": 280,
+      "vertex_count": 1560,
+      "triangle_count": 3108,
+      "positions_byte_offset": 543408,
+      "normals_byte_offset": 562128,
+      "indices_byte_offset": 580848,
+      "index_type": "uint32",
+      "centroid_um": [
+        91.47,
+        270.634,
+        166.699
+      ],
+      "bbox_min_um": [
+        -25.752,
+        149.02,
+        42.489
+      ],
+      "bbox_max_um": [
+        219.651,
+        392.925,
+        311.13
+      ],
+      "explode_dir": [
+        0.7252,
+        0.6554,
+        0.2111
+      ],
+      "volume_um3": 2151071.15,
+      "surface_area_um2": 146804.92,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "mb_kenyon_cells__left",
+      "region_id": "mb_kenyon_cells",
+      "macro_lobe_id": "mushroom_body",
+      "side": "left",
+      "color_hex": "#F59E0B",
+      "neuron_count": 2019,
+      "vertex_count": 198,
+      "triangle_count": 392,
+      "positions_byte_offset": 618144,
+      "normals_byte_offset": 620520,
+      "indices_byte_offset": 622896,
+      "index_type": "uint32",
+      "centroid_um": [
+        -87.826,
+        353.884,
+        48.008
+      ],
+      "bbox_min_um": [
+        -139.902,
+        301.997,
+        16.212
+      ],
+      "bbox_max_um": [
+        -37.037,
+        396.058,
+        76.237
+      ],
+      "explode_dir": [
+        -0.3473,
+        0.8577,
+        -0.379
+      ],
+      "volume_um3": 304014.64,
+      "surface_area_um2": 23426.09,
+      "pitch_um": 13.5,
+      "sigma_um": 18.23
+    },
+    {
+      "id": "mb_kenyon_cells__right",
+      "region_id": "mb_kenyon_cells",
+      "macro_lobe_id": "mushroom_body",
+      "side": "right",
+      "color_hex": "#F59E0B",
+      "neuron_count": 2045,
+      "vertex_count": 214,
+      "triangle_count": 424,
+      "positions_byte_offset": 627600,
+      "normals_byte_offset": 630168,
+      "indices_byte_offset": 632736,
+      "index_type": "uint32",
+      "centroid_um": [
+        91.654,
+        342.196,
+        52.312
+      ],
+      "bbox_min_um": [
+        41.568,
+        280.912,
+        18.244
+      ],
+      "bbox_max_um": [
+        147.886,
+        394.612,
+        81.516
+      ],
+      "explode_dir": [
+        0.414,
+        0.8312,
+        -0.371
+      ],
+      "volume_um3": 362098.91,
+      "surface_area_um2": 26805.42,
+      "pitch_um": 13.5,
+      "sigma_um": 18.23
+    },
+    {
+      "id": "mb_output_neurons__left",
+      "region_id": "mb_output_neurons",
+      "macro_lobe_id": "mushroom_body",
+      "side": "left",
+      "color_hex": "#D97706",
+      "neuron_count": 48,
+      "vertex_count": 883,
+      "triangle_count": 1752,
+      "positions_byte_offset": 637824,
+      "normals_byte_offset": 648420,
+      "indices_byte_offset": 659016,
+      "index_type": "uint32",
+      "centroid_um": [
+        -80.339,
+        385.994,
+        152.917
+      ],
+      "bbox_min_um": [
+        -184.526,
+        274.829,
+        20.313
+      ],
+      "bbox_max_um": [
+        26.628,
+        496.899,
+        302.282
+      ],
+      "explode_dir": [
+        -0.3031,
+        0.9513,
+        0.057
+      ],
+      "volume_um3": 934790.35,
+      "surface_area_um2": 79065.69,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "mb_output_neurons__right",
+      "region_id": "mb_output_neurons",
+      "macro_lobe_id": "mushroom_body",
+      "side": "right",
+      "color_hex": "#D97706",
+      "neuron_count": 49,
+      "vertex_count": 956,
+      "triangle_count": 1892,
+      "positions_byte_offset": 680040,
+      "normals_byte_offset": 691512,
+      "indices_byte_offset": 702984,
+      "index_type": "uint32",
+      "centroid_um": [
+        82.136,
+        380.219,
+        157.644
+      ],
+      "bbox_min_um": [
+        -20.715,
+        263.053,
+        16.187
+      ],
+      "bbox_max_um": [
+        178.503,
+        492.535,
+        312.582
+      ],
+      "explode_dir": [
+        0.3502,
+        0.9335,
+        0.0764
+      ],
+      "volume_um3": 1082892.05,
+      "surface_area_um2": 85849.78,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "mb_dopaminergic_modulatory__left",
+      "region_id": "mb_dopaminergic_modulatory",
+      "macro_lobe_id": "mushroom_body",
+      "side": "left",
+      "color_hex": "#FBBF24",
+      "neuron_count": 170,
+      "vertex_count": 308,
+      "triangle_count": 612,
+      "positions_byte_offset": 725688,
+      "normals_byte_offset": 729384,
+      "indices_byte_offset": 733080,
+      "index_type": "uint32",
+      "centroid_um": [
+        -59.901,
+        439.015,
+        198.364
+      ],
+      "bbox_min_um": [
+        -121.909,
+        403.013,
+        148.393
+      ],
+      "bbox_max_um": [
+        2.222,
+        478.305,
+        245.513
+      ],
+      "explode_dir": [
+        -0.183,
+        0.963,
+        0.1979
+      ],
+      "volume_um3": 431765.35,
+      "surface_area_um2": 29213.32,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "mb_dopaminergic_modulatory__right",
+      "region_id": "mb_dopaminergic_modulatory",
+      "macro_lobe_id": "mushroom_body",
+      "side": "right",
+      "color_hex": "#FBBF24",
+      "neuron_count": 170,
+      "vertex_count": 262,
+      "triangle_count": 520,
+      "positions_byte_offset": 740424,
+      "normals_byte_offset": 743568,
+      "indices_byte_offset": 746712,
+      "index_type": "uint32",
+      "centroid_um": [
+        61.449,
+        440.61,
+        185.89
+      ],
+      "bbox_min_um": [
+        16.124,
+        406.346,
+        136.006
+      ],
+      "bbox_max_um": [
+        106.496,
+        475.365,
+        235.941
+      ],
+      "explode_dir": [
+        0.2184,
+        0.9633,
+        0.1558
+      ],
+      "volume_um3": 306324.05,
+      "surface_area_um2": 23021.95,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "cx_columnar_compass__center",
+      "region_id": "cx_columnar_compass",
+      "macro_lobe_id": "central_complex",
+      "side": "center",
+      "color_hex": "#A855F7",
+      "neuron_count": 837,
+      "vertex_count": 290,
+      "triangle_count": 572,
+      "positions_byte_offset": 752952,
+      "normals_byte_offset": 756432,
+      "indices_byte_offset": 759912,
+      "index_type": "uint32",
+      "centroid_um": [
+        -0.606,
+        344.893,
+        71.89
+      ],
+      "bbox_min_um": [
+        -64.402,
+        265.536,
+        37.448
+      ],
+      "bbox_max_um": [
+        65.841,
+        417.461,
+        105.242
+      ],
+      "explode_dir": [
+        0.0,
+        0.853,
+        -0.5219
+      ],
+      "volume_um3": 451894.03,
+      "surface_area_um2": 36462.64,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cx_ring_tangential__center",
+      "region_id": "cx_ring_tangential",
+      "macro_lobe_id": "central_complex",
+      "side": "center",
+      "color_hex": "#9333EA",
+      "neuron_count": 2113,
+      "vertex_count": 760,
+      "triangle_count": 1500,
+      "positions_byte_offset": 766776,
+      "normals_byte_offset": 775896,
+      "indices_byte_offset": 785016,
+      "index_type": "uint32",
+      "centroid_um": [
+        -0.266,
+        355.19,
+        128.579
+      ],
+      "bbox_min_um": [
+        -148.114,
+        263.406,
+        19.853
+      ],
+      "bbox_max_um": [
+        139.982,
+        435.78,
+        292.647
+      ],
+      "explode_dir": [
+        0.0,
+        0.5524,
+        0.8336
+      ],
+      "volume_um3": 1653920.56,
+      "surface_area_um2": 100154.93,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cx_anterior_visual_tubu__left",
+      "region_id": "cx_anterior_visual_tubu",
+      "macro_lobe_id": "central_complex",
+      "side": "left",
+      "color_hex": "#C084FC",
+      "neuron_count": 77,
+      "vertex_count": 222,
+      "triangle_count": 440,
+      "positions_byte_offset": 803016,
+      "normals_byte_offset": 805680,
+      "indices_byte_offset": 808344,
+      "index_type": "uint32",
+      "centroid_um": [
+        -140.765,
+        410.048,
+        199.269
+      ],
+      "bbox_min_um": [
+        -163.475,
+        389.937,
+        172.373
+      ],
+      "bbox_max_um": [
+        -116.467,
+        429.729,
+        225.639
+      ],
+      "explode_dir": [
+        -0.5021,
+        0.8354,
+        0.2236
+      ],
+      "volume_um3": 50608.86,
+      "surface_area_um2": 6803.24,
+      "pitch_um": 7.0,
+      "sigma_um": 13.0
+    },
+    {
+      "id": "cx_anterior_visual_tubu__right",
+      "region_id": "cx_anterior_visual_tubu",
+      "macro_lobe_id": "central_complex",
+      "side": "right",
+      "color_hex": "#C084FC",
+      "neuron_count": 79,
+      "vertex_count": 238,
+      "triangle_count": 472,
+      "positions_byte_offset": 813624,
+      "normals_byte_offset": 816480,
+      "indices_byte_offset": 819336,
+      "index_type": "uint32",
+      "centroid_um": [
+        135.511,
+        393.652,
+        192.283
+      ],
+      "bbox_min_um": [
+        108.504,
+        372.525,
+        165.887
+      ],
+      "bbox_max_um": [
+        163.147,
+        414.986,
+        220.544
+      ],
+      "explode_dir": [
+        0.5433,
+        0.8134,
+        0.2076
+      ],
+      "volume_um3": 59668.82,
+      "surface_area_um2": 7696.53,
+      "pitch_um": 7.0,
+      "sigma_um": 13.0
+    },
+    {
+      "id": "olf_sensory_receptors__left",
+      "region_id": "olf_sensory_receptors",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "left",
+      "color_hex": "#34D399",
+      "neuron_count": 1034,
+      "vertex_count": 282,
+      "triangle_count": 560,
+      "positions_byte_offset": 825000,
+      "normals_byte_offset": 828384,
+      "indices_byte_offset": 831768,
+      "index_type": "uint32",
+      "centroid_um": [
+        -23.107,
+        364.518,
+        251.587
+      ],
+      "bbox_min_um": [
+        -118.434,
+        321.986,
+        211.571
+      ],
+      "bbox_max_um": [
+        73.291,
+        408.693,
+        290.652
+      ],
+      "explode_dir": [
+        -0.217,
+        0.7353,
+        0.642
+      ],
+      "volume_um3": 500274.52,
+      "surface_area_um2": 36808.97,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "olf_sensory_receptors__right",
+      "region_id": "olf_sensory_receptors",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "right",
+      "color_hex": "#34D399",
+      "neuron_count": 1696,
+      "vertex_count": 202,
+      "triangle_count": 400,
+      "positions_byte_offset": 838488,
+      "normals_byte_offset": 840912,
+      "indices_byte_offset": 843336,
+      "index_type": "uint32",
+      "centroid_um": [
+        31.04,
+        352.454,
+        256.382
+      ],
+      "bbox_min_um": [
+        -38.622,
+        308.235,
+        219.865
+      ],
+      "bbox_max_um": [
+        103.146,
+        396.851,
+        290.086
+      ],
+      "explode_dir": [
+        0.1508,
+        0.7117,
+        0.6861
+      ],
+      "volume_um3": 329352.14,
+      "surface_area_um2": 27013.94,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "olf_antennal_lobe__left",
+      "region_id": "olf_antennal_lobe",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "left",
+      "color_hex": "#10B981",
+      "neuron_count": 574,
+      "vertex_count": 322,
+      "triangle_count": 640,
+      "positions_byte_offset": 848136,
+      "normals_byte_offset": 852000,
+      "indices_byte_offset": 855864,
+      "index_type": "uint32",
+      "centroid_um": [
+        -93.743,
+        364.38,
+        261.753
+      ],
+      "bbox_min_um": [
+        -148.947,
+        293.781,
+        207.886
+      ],
+      "bbox_max_um": [
+        -21.25,
+        434.994,
+        327.383
+      ],
+      "explode_dir": [
+        -0.3393,
+        0.6888,
+        0.6406
+      ],
+      "volume_um3": 579370.0,
+      "surface_area_um2": 42170.41,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "olf_antennal_lobe__right",
+      "region_id": "olf_antennal_lobe",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "right",
+      "color_hex": "#10B981",
+      "neuron_count": 570,
+      "vertex_count": 376,
+      "triangle_count": 748,
+      "positions_byte_offset": 863544,
+      "normals_byte_offset": 868056,
+      "indices_byte_offset": 872568,
+      "index_type": "uint32",
+      "centroid_um": [
+        93.2,
+        339.523,
+        270.429
+      ],
+      "bbox_min_um": [
+        23.07,
+        252.188,
+        211.987
+      ],
+      "bbox_max_um": [
+        156.195,
+        409.033,
+        338.179
+      ],
+      "explode_dir": [
+        0.3838,
+        0.6107,
+        0.6926
+      ],
+      "volume_um3": 710499.42,
+      "surface_area_um2": 48436.86,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "olf_lateral_horn__left",
+      "region_id": "olf_lateral_horn",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "left",
+      "color_hex": "#059669",
+      "neuron_count": 1004,
+      "vertex_count": 501,
+      "triangle_count": 1000,
+      "positions_byte_offset": 881544,
+      "normals_byte_offset": 887556,
+      "indices_byte_offset": 893568,
+      "index_type": "uint32",
+      "centroid_um": [
+        -184.331,
+        369.448,
+        108.33
+      ],
+      "bbox_min_um": [
+        -246.438,
+        286.282,
+        24.732
+      ],
+      "bbox_max_um": [
+        -115.451,
+        441.159,
+        203.534
+      ],
+      "explode_dir": [
+        -0.6903,
+        0.714,
+        -0.1167
+      ],
+      "volume_um3": 1447360.51,
+      "surface_area_um2": 70421.77,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "olf_lateral_horn__right",
+      "region_id": "olf_lateral_horn",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "right",
+      "color_hex": "#059669",
+      "neuron_count": 997,
+      "vertex_count": 524,
+      "triangle_count": 1044,
+      "positions_byte_offset": 905568,
+      "normals_byte_offset": 911856,
+      "indices_byte_offset": 918144,
+      "index_type": "uint32",
+      "centroid_um": [
+        184.042,
+        346.714,
+        113.94
+      ],
+      "bbox_min_um": [
+        100.781,
+        273.043,
+        26.925
+      ],
+      "bbox_max_um": [
+        246.767,
+        417.651,
+        231.269
+      ],
+      "explode_dir": [
+        0.7531,
+        0.6504,
+        -0.0987
+      ],
+      "volume_um3": 1430934.72,
+      "surface_area_um2": 72733.73,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "chemo_gustatory_sensory__left",
+      "region_id": "chemo_gustatory_sensory",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "left",
+      "color_hex": "#6EE7B7",
+      "neuron_count": 138,
+      "vertex_count": 456,
+      "triangle_count": 908,
+      "positions_byte_offset": 930672,
+      "normals_byte_offset": 936144,
+      "indices_byte_offset": 941616,
+      "index_type": "uint32",
+      "centroid_um": [
+        -31.294,
+        226.979,
+        265.349
+      ],
+      "bbox_min_um": [
+        -88.137,
+        147.716,
+        201.599
+      ],
+      "bbox_max_um": [
+        18.224,
+        298.856,
+        317.719
+      ],
+      "explode_dir": [
+        -0.1946,
+        0.3173,
+        0.9281
+      ],
+      "volume_um3": 731435.73,
+      "surface_area_um2": 42720.44,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "chemo_gustatory_sensory__right",
+      "region_id": "chemo_gustatory_sensory",
+      "macro_lobe_id": "olfactory_chemosensory",
+      "side": "right",
+      "color_hex": "#6EE7B7",
+      "neuron_count": 137,
+      "vertex_count": 442,
+      "triangle_count": 880,
+      "positions_byte_offset": 952512,
+      "normals_byte_offset": 957816,
+      "indices_byte_offset": 963120,
+      "index_type": "uint32",
+      "centroid_um": [
+        27.183,
+        223.396,
+        270.658
+      ],
+      "bbox_min_um": [
+        -22.322,
+        142.23,
+        216.613
+      ],
+      "bbox_max_um": [
+        89.613,
+        295.104,
+        319.822
+      ],
+      "explode_dir": [
+        0.2256,
+        0.2807,
+        0.9329
+      ],
+      "volume_um3": 688928.58,
+      "surface_area_um2": 41359.66,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "sens_mechano_auditory__left",
+      "region_id": "sens_mechano_auditory",
+      "macro_lobe_id": "mechanosensory_multimodal",
+      "side": "left",
+      "color_hex": "#F472B6",
+      "neuron_count": 897,
+      "vertex_count": 812,
+      "triangle_count": 1616,
+      "positions_byte_offset": 973680,
+      "normals_byte_offset": 983424,
+      "indices_byte_offset": 993168,
+      "index_type": "uint32",
+      "centroid_um": [
+        -47.995,
+        136.951,
+        179.643
+      ],
+      "bbox_min_um": [
+        -127.695,
+        -67.203,
+        39.652
+      ],
+      "bbox_max_um": [
+        11.043,
+        321.662,
+        310.327
+      ],
+      "explode_dir": [
+        -0.5714,
+        -0.6172,
+        0.5409
+      ],
+      "volume_um3": 1859596.04,
+      "surface_area_um2": 107756.44,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "sens_mechano_auditory__right",
+      "region_id": "sens_mechano_auditory",
+      "macro_lobe_id": "mechanosensory_multimodal",
+      "side": "right",
+      "color_hex": "#F472B6",
+      "neuron_count": 871,
+      "vertex_count": 728,
+      "triangle_count": 1448,
+      "positions_byte_offset": 1012560,
+      "normals_byte_offset": 1021296,
+      "indices_byte_offset": 1030032,
+      "index_type": "uint32",
+      "centroid_um": [
+        23.083,
+        105.679,
+        164.511
+      ],
+      "bbox_min_um": [
+        -47.253,
+        -117.661,
+        -8.499
+      ],
+      "bbox_max_um": [
+        117.489,
+        318.469,
+        316.252
+      ],
+      "explode_dir": [
+        0.3206,
+        -0.8992,
+        0.2977
+      ],
+      "volume_um3": 2473323.93,
+      "surface_area_um2": 130118.17,
+      "pitch_um": 16.83,
+      "sigma_um": 21.04
+    },
+    {
+      "id": "sens_ascending_body__left",
+      "region_id": "sens_ascending_body",
+      "macro_lobe_id": "mechanosensory_multimodal",
+      "side": "left",
+      "color_hex": "#EC4899",
+      "neuron_count": 266,
+      "vertex_count": 596,
+      "triangle_count": 1188,
+      "positions_byte_offset": 1047408,
+      "normals_byte_offset": 1054560,
+      "indices_byte_offset": 1061712,
+      "index_type": "uint32",
+      "centroid_um": [
+        -44.245,
+        -161.742,
+        6.863
+      ],
+      "bbox_min_um": [
+        -103.499,
+        -322.82,
+        -102.499
+      ],
+      "bbox_max_um": [
+        18.192,
+        7.983,
+        116.241
+      ],
+      "explode_dir": [
+        -0.095,
+        -0.9262,
+        -0.3649
+      ],
+      "volume_um3": 2816285.19,
+      "surface_area_um2": 117412.96,
+      "pitch_um": 17.09,
+      "sigma_um": 21.36
+    },
+    {
+      "id": "sens_ascending_body__right",
+      "region_id": "sens_ascending_body",
+      "macro_lobe_id": "mechanosensory_multimodal",
+      "side": "right",
+      "color_hex": "#EC4899",
+      "neuron_count": 269,
+      "vertex_count": 696,
+      "triangle_count": 1384,
+      "positions_byte_offset": 1075968,
+      "normals_byte_offset": 1084320,
+      "indices_byte_offset": 1092672,
+      "index_type": "uint32",
+      "centroid_um": [
+        18.385,
+        -123.21,
+        33.031
+      ],
+      "bbox_min_um": [
+        -44.572,
+        -312.312,
+        -97.718
+      ],
+      "bbox_max_um": [
+        74.07,
+        95.015,
+        197.795
+      ],
+      "explode_dir": [
+        0.0625,
+        -0.9384,
+        -0.3399
+      ],
+      "volume_um3": 3042979.24,
+      "surface_area_um2": 131375.53,
+      "pitch_um": 17.13,
+      "sigma_um": 21.42
+    },
+    {
+      "id": "cb_superior_protocerebrum__left",
+      "region_id": "cb_superior_protocerebrum",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "left",
+      "color_hex": "#818CF8",
+      "neuron_count": 4525,
+      "vertex_count": 428,
+      "triangle_count": 852,
+      "positions_byte_offset": 1109280,
+      "normals_byte_offset": 1114416,
+      "indices_byte_offset": 1119552,
+      "index_type": "uint32",
+      "centroid_um": [
+        -115.261,
+        378.284,
+        110.482
+      ],
+      "bbox_min_um": [
+        -250.04,
+        266.784,
+        21.563
+      ],
+      "bbox_max_um": [
+        11.199,
+        469.811,
+        232.75
+      ],
+      "explode_dir": [
+        -0.49,
+        0.8627,
+        -0.125
+      ],
+      "volume_um3": 3258802.89,
+      "surface_area_um2": 147360.99,
+      "pitch_um": 22.9,
+      "sigma_um": 28.63
+    },
+    {
+      "id": "cb_superior_protocerebrum__right",
+      "region_id": "cb_superior_protocerebrum",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "right",
+      "color_hex": "#818CF8",
+      "neuron_count": 4314,
+      "vertex_count": 404,
+      "triangle_count": 804,
+      "positions_byte_offset": 1129776,
+      "normals_byte_offset": 1134624,
+      "indices_byte_offset": 1139472,
+      "index_type": "uint32",
+      "centroid_um": [
+        111.18,
+        368.571,
+        112.811
+      ],
+      "bbox_min_um": [
+        -9.746,
+        262.311,
+        25.27
+      ],
+      "bbox_max_um": [
+        246.801,
+        470.849,
+        239.192
+      ],
+      "explode_dir": [
+        0.5275,
+        0.8414,
+        -0.1178
+      ],
+      "volume_um3": 3404594.24,
+      "surface_area_um2": 148215.8,
+      "pitch_um": 24.03,
+      "sigma_um": 30.03
+    },
+    {
+      "id": "cb_ventrolateral_protocerebrum__left",
+      "region_id": "cb_ventrolateral_protocerebrum",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "left",
+      "color_hex": "#6366F1",
+      "neuron_count": 3199,
+      "vertex_count": 414,
+      "triangle_count": 824,
+      "positions_byte_offset": 1149120,
+      "normals_byte_offset": 1154088,
+      "indices_byte_offset": 1159056,
+      "index_type": "uint32",
+      "centroid_um": [
+        -147.638,
+        326.783,
+        169.592
+      ],
+      "bbox_min_um": [
+        -238.296,
+        208.353,
+        48.527
+      ],
+      "bbox_max_um": [
+        -44.476,
+        444.592,
+        300.886
+      ],
+      "explode_dir": [
+        -0.6985,
+        0.6995,
+        0.1511
+      ],
+      "volume_um3": 3540643.17,
+      "surface_area_um2": 152011.35,
+      "pitch_um": 23.95,
+      "sigma_um": 29.94
+    },
+    {
+      "id": "cb_ventrolateral_protocerebrum__right",
+      "region_id": "cb_ventrolateral_protocerebrum",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "right",
+      "color_hex": "#6366F1",
+      "neuron_count": 3311,
+      "vertex_count": 380,
+      "triangle_count": 756,
+      "positions_byte_offset": 1168944,
+      "normals_byte_offset": 1173504,
+      "indices_byte_offset": 1178064,
+      "index_type": "uint32",
+      "centroid_um": [
+        143.047,
+        316.331,
+        171.663
+      ],
+      "bbox_min_um": [
+        38.887,
+        218.94,
+        51.782
+      ],
+      "bbox_max_um": [
+        241.195,
+        425.86,
+        297.192
+      ],
+      "explode_dir": [
+        0.7341,
+        0.659,
+        0.1638
+      ],
+      "volume_um3": 2990213.85,
+      "surface_area_um2": 135794.95,
+      "pitch_um": 23.9,
+      "sigma_um": 29.88
+    },
+    {
+      "id": "cb_inferior_posterior_central__left",
+      "region_id": "cb_inferior_posterior_central",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "left",
+      "color_hex": "#4F46E5",
+      "neuron_count": 1438,
+      "vertex_count": 1158,
+      "triangle_count": 2300,
+      "positions_byte_offset": 1187136,
+      "normals_byte_offset": 1201032,
+      "indices_byte_offset": 1214928,
+      "index_type": "uint32",
+      "centroid_um": [
+        -83.812,
+        344.491,
+        149.885
+      ],
+      "bbox_min_um": [
+        -215.29,
+        202.985,
+        30.735
+      ],
+      "bbox_max_um": [
+        9.625,
+        487.469,
+        322.218
+      ],
+      "explode_dir": [
+        -0.4404,
+        0.8956,
+        0.0624
+      ],
+      "volume_um3": 2403753.96,
+      "surface_area_um2": 153767.87,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cb_inferior_posterior_central__right",
+      "region_id": "cb_inferior_posterior_central",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "right",
+      "color_hex": "#4F46E5",
+      "neuron_count": 1451,
+      "vertex_count": 1199,
+      "triangle_count": 2396,
+      "positions_byte_offset": 1242528,
+      "normals_byte_offset": 1256916,
+      "indices_byte_offset": 1271304,
+      "index_type": "uint32",
+      "centroid_um": [
+        77.807,
+        332.958,
+        154.524
+      ],
+      "bbox_min_um": [
+        -12.586,
+        192.691,
+        38.002
+      ],
+      "bbox_max_um": [
+        212.038,
+        482.933,
+        327.053
+      ],
+      "explode_dir": [
+        0.4818,
+        0.8714,
+        0.0924
+      ],
+      "volume_um3": 2399515.3,
+      "surface_area_um2": 157827.1,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cb_gnathal_sez__left",
+      "region_id": "cb_gnathal_sez",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "left",
+      "color_hex": "#4338CA",
+      "neuron_count": 1583,
+      "vertex_count": 685,
+      "triangle_count": 1368,
+      "positions_byte_offset": 1300056,
+      "normals_byte_offset": 1308276,
+      "indices_byte_offset": 1316496,
+      "index_type": "uint32",
+      "centroid_um": [
+        -70.764,
+        226.219,
+        266.479
+      ],
+      "bbox_min_um": [
+        -172.59,
+        100.28,
+        180.688
+      ],
+      "bbox_max_um": [
+        16.337,
+        352.243,
+        334.586
+      ],
+      "explode_dir": [
+        -0.4402,
+        0.2836,
+        0.8519
+      ],
+      "volume_um3": 1597146.16,
+      "surface_area_um2": 93368.06,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cb_gnathal_sez__right",
+      "region_id": "cb_gnathal_sez",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "right",
+      "color_hex": "#4338CA",
+      "neuron_count": 1678,
+      "vertex_count": 719,
+      "triangle_count": 1436,
+      "positions_byte_offset": 1332912,
+      "normals_byte_offset": 1341540,
+      "indices_byte_offset": 1350168,
+      "index_type": "uint32",
+      "centroid_um": [
+        60.045,
+        220.627,
+        274.626
+      ],
+      "bbox_min_um": [
+        -30.342,
+        97.464,
+        189.473
+      ],
+      "bbox_max_um": [
+        165.496,
+        341.842,
+        353.539
+      ],
+      "explode_dir": [
+        0.4178,
+        0.2383,
+        0.8767
+      ],
+      "volume_um3": 1695479.39,
+      "surface_area_um2": 95173.08,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "cb_gnathal_sez__center",
+      "region_id": "cb_gnathal_sez",
+      "macro_lobe_id": "central_protocerebrum",
+      "side": "center",
+      "color_hex": "#4338CA",
+      "neuron_count": 75,
+      "vertex_count": 454,
+      "triangle_count": 900,
+      "positions_byte_offset": 1367400,
+      "normals_byte_offset": 1372848,
+      "indices_byte_offset": 1378296,
+      "index_type": "uint32",
+      "centroid_um": [
+        -8.593,
+        163.962,
+        215.54
+      ],
+      "bbox_min_um": [
+        -48.509,
+        105.199,
+        120.487
+      ],
+      "bbox_max_um": [
+        36.362,
+        260.325,
+        327.709
+      ],
+      "explode_dir": [
+        0.0,
+        -0.9207,
+        0.3903
+      ],
+      "volume_um3": 588032.03,
+      "surface_area_um2": 42632.97,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "out_descending__left",
+      "region_id": "out_descending",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "left",
+      "color_hex": "#EF4444",
+      "neuron_count": 663,
+      "vertex_count": 970,
+      "triangle_count": 1928,
+      "positions_byte_offset": 1389096,
+      "normals_byte_offset": 1400736,
+      "indices_byte_offset": 1412376,
+      "index_type": "uint32",
+      "centroid_um": [
+        -65.988,
+        244.105,
+        202.631
+      ],
+      "bbox_min_um": [
+        -162.595,
+        108.241,
+        41.694
+      ],
+      "bbox_max_um": [
+        20.194,
+        433.822,
+        344.668
+      ],
+      "explode_dir": [
+        -0.7843,
+        0.2615,
+        0.5626
+      ],
+      "volume_um3": 2327980.92,
+      "surface_area_um2": 130542.19,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "out_descending__right",
+      "region_id": "out_descending",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "right",
+      "color_hex": "#EF4444",
+      "neuron_count": 655,
+      "vertex_count": 864,
+      "triangle_count": 1712,
+      "positions_byte_offset": 1435512,
+      "normals_byte_offset": 1445880,
+      "indices_byte_offset": 1456248,
+      "index_type": "uint32",
+      "centroid_um": [
+        56.837,
+        233.594,
+        212.372
+      ],
+      "bbox_min_um": [
+        -25.015,
+        113.129,
+        50.285
+      ],
+      "bbox_max_um": [
+        143.249,
+        422.173,
+        351.277
+      ],
+      "explode_dir": [
+        0.7482,
+        0.1204,
+        0.6524
+      ],
+      "volume_um3": 1969278.94,
+      "surface_area_um2": 114039.28,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "out_motor__left",
+      "region_id": "out_motor",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "left",
+      "color_hex": "#DC2626",
+      "neuron_count": 56,
+      "vertex_count": 879,
+      "triangle_count": 1744,
+      "positions_byte_offset": 1476792,
+      "normals_byte_offset": 1487340,
+      "indices_byte_offset": 1497888,
+      "index_type": "uint32",
+      "centroid_um": [
+        -64.945,
+        242.597,
+        267.221
+      ],
+      "bbox_min_um": [
+        -157.195,
+        118.88,
+        131.269
+      ],
+      "bbox_max_um": [
+        21.926,
+        357.506,
+        339.586
+      ],
+      "explode_dir": [
+        -0.4796,
+        0.1506,
+        0.8645
+      ],
+      "volume_um3": 1017042.12,
+      "surface_area_um2": 79663.95,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "out_motor__right",
+      "region_id": "out_motor",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "right",
+      "color_hex": "#DC2626",
+      "neuron_count": 55,
+      "vertex_count": 776,
+      "triangle_count": 1552,
+      "positions_byte_offset": 1518816,
+      "normals_byte_offset": 1528128,
+      "indices_byte_offset": 1537440,
+      "index_type": "uint32",
+      "centroid_um": [
+        66.657,
+        233.165,
+        274.582
+      ],
+      "bbox_min_um": [
+        1.145,
+        134.272,
+        132.033
+      ],
+      "bbox_max_um": [
+        145.378,
+        344.119,
+        352.433
+      ],
+      "explode_dir": [
+        0.5232,
+        0.0695,
+        0.8494
+      ],
+      "volume_um3": 893581.89,
+      "surface_area_um2": 70962.36,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "out_endocrine__left",
+      "region_id": "out_endocrine",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "left",
+      "color_hex": "#F87171",
+      "neuron_count": 32,
+      "vertex_count": 576,
+      "triangle_count": 1136,
+      "positions_byte_offset": 1556064,
+      "normals_byte_offset": 1562976,
+      "indices_byte_offset": 1569888,
+      "index_type": "uint32",
+      "centroid_um": [
+        -51.98,
+        409.397,
+        88.789
+      ],
+      "bbox_min_um": [
+        -189.249,
+        258.787,
+        13.137
+      ],
+      "bbox_max_um": [
+        40.291,
+        489.337,
+        318.901
+      ],
+      "explode_dir": [
+        -0.2003,
+        0.9566,
+        -0.2115
+      ],
+      "volume_um3": 692538.7,
+      "surface_area_um2": 51270.32,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "out_endocrine__right",
+      "region_id": "out_endocrine",
+      "macro_lobe_id": "motor_output_endocrine",
+      "side": "right",
+      "color_hex": "#F87171",
+      "neuron_count": 44,
+      "vertex_count": 680,
+      "triangle_count": 1352,
+      "positions_byte_offset": 1583520,
+      "normals_byte_offset": 1591680,
+      "indices_byte_offset": 1599840,
+      "index_type": "uint32",
+      "centroid_um": [
+        42.523,
+        401.444,
+        93.719
+      ],
+      "bbox_min_um": [
+        -46.15,
+        259.276,
+        23.855
+      ],
+      "bbox_max_um": [
+        179.433,
+        489.305,
+        322.594
+      ],
+      "explode_dir": [
+        0.2079,
+        0.9579,
+        -0.1978
+      ],
+      "volume_um3": 976937.77,
+      "surface_area_um2": 62737.64,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_leg_t1_pro__left",
+      "region_id": "vnc_leg_t1_pro",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "left",
+      "color_hex": "#FB923C",
+      "neuron_count": 1123,
+      "vertex_count": 624,
+      "triangle_count": 1240,
+      "positions_byte_offset": 1616064,
+      "normals_byte_offset": 1623552,
+      "indices_byte_offset": 1631040,
+      "index_type": "uint32",
+      "centroid_um": [
+        -80.0,
+        -149.781,
+        91.016
+      ],
+      "bbox_min_um": [
+        -163.719,
+        -243.318,
+        -16.395
+      ],
+      "bbox_max_um": [
+        6.861,
+        -32.78,
+        172.769
+      ],
+      "explode_dir": [
+        -0.2181,
+        -0.9661,
+        -0.1381
+      ],
+      "volume_um3": 1258241.0,
+      "surface_area_um2": 84751.67,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_t1_pro__right",
+      "region_id": "vnc_leg_t1_pro",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "right",
+      "color_hex": "#FB923C",
+      "neuron_count": 1136,
+      "vertex_count": 722,
+      "triangle_count": 1444,
+      "positions_byte_offset": 1645920,
+      "normals_byte_offset": 1654584,
+      "indices_byte_offset": 1663248,
+      "index_type": "uint32",
+      "centroid_um": [
+        50.545,
+        -152.907,
+        77.539
+      ],
+      "bbox_min_um": [
+        -35.281,
+        -245.18,
+        -37.551
+      ],
+      "bbox_max_um": [
+        131.493,
+        -53.657,
+        163.611
+      ],
+      "explode_dir": [
+        0.1595,
+        -0.9713,
+        -0.1765
+      ],
+      "volume_um3": 1467470.15,
+      "surface_area_um2": 97215.18,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_t2_meso__left",
+      "region_id": "vnc_leg_t2_meso",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "left",
+      "color_hex": "#F97316",
+      "neuron_count": 1005,
+      "vertex_count": 726,
+      "triangle_count": 1456,
+      "positions_byte_offset": 1680576,
+      "normals_byte_offset": 1689288,
+      "indices_byte_offset": 1698000,
+      "index_type": "uint32",
+      "centroid_um": [
+        -73.68,
+        -292.925,
+        4.108
+      ],
+      "bbox_min_um": [
+        -142.981,
+        -414.501,
+        -103.309
+      ],
+      "bbox_max_um": [
+        22.539,
+        -185.876,
+        95.417
+      ],
+      "explode_dir": [
+        -0.1379,
+        -0.9532,
+        -0.2691
+      ],
+      "volume_um3": 1648989.17,
+      "surface_area_um2": 99845.91,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_t2_meso__right",
+      "region_id": "vnc_leg_t2_meso",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "right",
+      "color_hex": "#F97316",
+      "neuron_count": 964,
+      "vertex_count": 741,
+      "triangle_count": 1480,
+      "positions_byte_offset": 1715472,
+      "normals_byte_offset": 1724364,
+      "indices_byte_offset": 1733256,
+      "index_type": "uint32",
+      "centroid_um": [
+        46.86,
+        -289.682,
+        2.662
+      ],
+      "bbox_min_um": [
+        -35.572,
+        -410.119,
+        -115.427
+      ],
+      "bbox_max_um": [
+        119.342,
+        -183.25,
+        137.038
+      ],
+      "explode_dir": [
+        0.1042,
+        -0.9559,
+        -0.2747
+      ],
+      "volume_um3": 1584289.95,
+      "surface_area_um2": 96937.72,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_t3_meta__left",
+      "region_id": "vnc_leg_t3_meta",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "left",
+      "color_hex": "#EA580C",
+      "neuron_count": 1188,
+      "vertex_count": 602,
+      "triangle_count": 1196,
+      "positions_byte_offset": 1751016,
+      "normals_byte_offset": 1758240,
+      "indices_byte_offset": 1765464,
+      "index_type": "uint32",
+      "centroid_um": [
+        -66.095,
+        -415.151,
+        -183.038
+      ],
+      "bbox_min_um": [
+        -131.932,
+        -484.271,
+        -286.928
+      ],
+      "bbox_max_um": [
+        11.828,
+        -333.271,
+        13.751
+      ],
+      "explode_dir": [
+        -0.0899,
+        -0.8773,
+        -0.4714
+      ],
+      "volume_um3": 1395397.51,
+      "surface_area_um2": 78938.37,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_t3_meta__right",
+      "region_id": "vnc_leg_t3_meta",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "right",
+      "color_hex": "#EA580C",
+      "neuron_count": 1163,
+      "vertex_count": 589,
+      "triangle_count": 1172,
+      "positions_byte_offset": 1779816,
+      "normals_byte_offset": 1786884,
+      "indices_byte_offset": 1793952,
+      "index_type": "uint32",
+      "centroid_um": [
+        30.999,
+        -415.373,
+        -200.965
+      ],
+      "bbox_min_um": [
+        -43.245,
+        -487.814,
+        -296.713
+      ],
+      "bbox_max_um": [
+        104.865,
+        -334.605,
+        -53.18
+      ],
+      "explode_dir": [
+        0.0518,
+        -0.8687,
+        -0.4926
+      ],
+      "volume_um3": 1538831.34,
+      "surface_area_um2": 77600.14,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_interneurons__left",
+      "region_id": "vnc_leg_interneurons",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "left",
+      "color_hex": "#FDBA74",
+      "neuron_count": 593,
+      "vertex_count": 1718,
+      "triangle_count": 3428,
+      "positions_byte_offset": 1808016,
+      "normals_byte_offset": 1828632,
+      "indices_byte_offset": 1849248,
+      "index_type": "uint32",
+      "centroid_um": [
+        -63.359,
+        -278.402,
+        -52.631
+      ],
+      "bbox_min_um": [
+        -151.043,
+        -476.131,
+        -267.529
+      ],
+      "bbox_max_um": [
+        5.296,
+        -47.096,
+        163.548
+      ],
+      "explode_dir": [
+        -0.1164,
+        -0.9177,
+        -0.3799
+      ],
+      "volume_um3": 3487320.5,
+      "surface_area_um2": 225976.7,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_leg_interneurons__right",
+      "region_id": "vnc_leg_interneurons",
+      "macro_lobe_id": "vnc_leg_motor_circuits",
+      "side": "right",
+      "color_hex": "#FDBA74",
+      "neuron_count": 555,
+      "vertex_count": 1601,
+      "triangle_count": 3196,
+      "positions_byte_offset": 1890384,
+      "normals_byte_offset": 1909596,
+      "indices_byte_offset": 1928808,
+      "index_type": "uint32",
+      "centroid_um": [
+        29.231,
+        -274.384,
+        -53.566
+      ],
+      "bbox_min_um": [
+        -44.606,
+        -471.066,
+        -270.108
+      ],
+      "bbox_max_um": [
+        122.136,
+        -59.734,
+        154.595
+      ],
+      "explode_dir": [
+        0.0682,
+        -0.9199,
+        -0.3861
+      ],
+      "volume_um3": 3050742.23,
+      "surface_area_um2": 212707.97,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_wing_tectulum__left",
+      "region_id": "vnc_wing_tectulum",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "left",
+      "color_hex": "#14B8A6",
+      "neuron_count": 1674,
+      "vertex_count": 1135,
+      "triangle_count": 2268,
+      "positions_byte_offset": 1967160,
+      "normals_byte_offset": 1980780,
+      "indices_byte_offset": 1994400,
+      "index_type": "uint32",
+      "centroid_um": [
+        -69.319,
+        -266.202,
+        -50.298
+      ],
+      "bbox_min_um": [
+        -147.961,
+        -453.797,
+        -240.74
+      ],
+      "bbox_max_um": [
+        2.152,
+        -110.743,
+        100.334
+      ],
+      "explode_dir": [
+        -0.1312,
+        -0.914,
+        -0.3839
+      ],
+      "volume_um3": 2263303.69,
+      "surface_area_um2": 153292.43,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_wing_tectulum__right",
+      "region_id": "vnc_wing_tectulum",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "right",
+      "color_hex": "#14B8A6",
+      "neuron_count": 1710,
+      "vertex_count": 1110,
+      "triangle_count": 2216,
+      "positions_byte_offset": 2021616,
+      "normals_byte_offset": 2034936,
+      "indices_byte_offset": 2048256,
+      "index_type": "uint32",
+      "centroid_um": [
+        38.836,
+        -257.078,
+        -53.795
+      ],
+      "bbox_min_um": [
+        -29.449,
+        -449.708,
+        -244.152
+      ],
+      "bbox_max_um": [
+        119.921,
+        -101.729,
+        105.185
+      ],
+      "explode_dir": [
+        0.0902,
+        -0.9127,
+        -0.3986
+      ],
+      "volume_um3": 2365069.1,
+      "surface_area_um2": 148561.06,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_wing_tectulum__center",
+      "region_id": "vnc_wing_tectulum",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "center",
+      "color_hex": "#14B8A6",
+      "neuron_count": 196,
+      "vertex_count": 464,
+      "triangle_count": 920,
+      "positions_byte_offset": 2074848,
+      "normals_byte_offset": 2080416,
+      "indices_byte_offset": 2085984,
+      "index_type": "uint32",
+      "centroid_um": [
+        -5.995,
+        -278.228,
+        17.701
+      ],
+      "bbox_min_um": [
+        -46.242,
+        -450.372,
+        -234.42
+      ],
+      "bbox_max_um": [
+        40.501,
+        -184.77,
+        117.792
+      ],
+      "explode_dir": [
+        -0.0026,
+        -0.9674,
+        -0.2534
+      ],
+      "volume_um3": 627274.75,
+      "surface_area_um2": 43020.56,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_haltere_neck__left",
+      "region_id": "vnc_haltere_neck",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "left",
+      "color_hex": "#2DD4BF",
+      "neuron_count": 139,
+      "vertex_count": 694,
+      "triangle_count": 1376,
+      "positions_byte_offset": 2097024,
+      "normals_byte_offset": 2105352,
+      "indices_byte_offset": 2113680,
+      "index_type": "uint32",
+      "centroid_um": [
+        -51.521,
+        -281.509,
+        -144.093
+      ],
+      "bbox_min_um": [
+        -114.107,
+        -433.624,
+        -257.007
+      ],
+      "bbox_max_um": [
+        14.854,
+        -58.764,
+        159.939
+      ],
+      "explode_dir": [
+        -0.0856,
+        -0.8514,
+        -0.5175
+      ],
+      "volume_um3": 1216766.19,
+      "surface_area_um2": 80459.86,
+      "pitch_um": 13.44,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_haltere_neck__right",
+      "region_id": "vnc_haltere_neck",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "right",
+      "color_hex": "#2DD4BF",
+      "neuron_count": 156,
+      "vertex_count": 733,
+      "triangle_count": 1460,
+      "positions_byte_offset": 2130192,
+      "normals_byte_offset": 2138988,
+      "indices_byte_offset": 2147784,
+      "index_type": "uint32",
+      "centroid_um": [
+        8.531,
+        -293.517,
+        -166.195
+      ],
+      "bbox_min_um": [
+        -52.255,
+        -453.126,
+        -270.11
+      ],
+      "bbox_max_um": [
+        65.64,
+        -76.538,
+        149.29
+      ],
+      "explode_dir": [
+        0.0849,
+        -0.8396,
+        -0.5365
+      ],
+      "volume_um3": 1362750.57,
+      "surface_area_um2": 88456.16,
+      "pitch_um": 13.55,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_wing_motor_song__left",
+      "region_id": "vnc_wing_motor_song",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "left",
+      "color_hex": "#0D9488",
+      "neuron_count": 100,
+      "vertex_count": 796,
+      "triangle_count": 1580,
+      "positions_byte_offset": 2165304,
+      "normals_byte_offset": 2174856,
+      "indices_byte_offset": 2184408,
+      "index_type": "uint32",
+      "centroid_um": [
+        -82.005,
+        -241.598,
+        5.814
+      ],
+      "bbox_min_um": [
+        -148.316,
+        -368.279,
+        -96.326
+      ],
+      "bbox_max_um": [
+        8.489,
+        -130.962,
+        99.989
+      ],
+      "explode_dir": [
+        -0.1709,
+        -0.9405,
+        -0.2938
+      ],
+      "volume_um3": 1013099.57,
+      "surface_area_um2": 72106.24,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_wing_motor_song__right",
+      "region_id": "vnc_wing_motor_song",
+      "macro_lobe_id": "vnc_wing_flight_circuits",
+      "side": "right",
+      "color_hex": "#0D9488",
+      "neuron_count": 91,
+      "vertex_count": 866,
+      "triangle_count": 1724,
+      "positions_byte_offset": 2203368,
+      "normals_byte_offset": 2213760,
+      "indices_byte_offset": 2224152,
+      "index_type": "uint32",
+      "centroid_um": [
+        64.975,
+        -236.055,
+        -7.818
+      ],
+      "bbox_min_um": [
+        -9.865,
+        -370.411,
+        -112.978
+      ],
+      "bbox_max_um": [
+        126.623,
+        -111.729,
+        99.799
+      ],
+      "explode_dir": [
+        0.1549,
+        -0.9327,
+        -0.3256
+      ],
+      "volume_um3": 1287443.26,
+      "surface_area_um2": 79888.69,
+      "pitch_um": 12.0,
+      "sigma_um": 19.2
+    },
+    {
+      "id": "vnc_proprio_sensory__left",
+      "region_id": "vnc_proprio_sensory",
+      "macro_lobe_id": "vnc_sensory_ascending",
+      "side": "left",
+      "color_hex": "#F43F5E",
+      "neuron_count": 3184,
+      "vertex_count": 244,
+      "triangle_count": 484,
+      "positions_byte_offset": 2244840,
+      "normals_byte_offset": 2247768,
+      "indices_byte_offset": 2250696,
+      "index_type": "uint32",
+      "centroid_um": [
+        -38.711,
+        -310.97,
+        -137.298
+      ],
+      "bbox_min_um": [
+        -96.866,
+        -425.453,
+        -284.375
+      ],
+      "bbox_max_um": [
+        27.924,
+        -190.692,
+        9.422
+      ],
+      "explode_dir": [
+        -0.0599,
+        -0.8717,
+        -0.4864
+      ],
+      "volume_um3": 2857926.49,
+      "surface_area_um2": 117182.38,
+      "pitch_um": 28.0,
+      "sigma_um": 35.0
+    },
+    {
+      "id": "vnc_proprio_sensory__right",
+      "region_id": "vnc_proprio_sensory",
+      "macro_lobe_id": "vnc_sensory_ascending",
+      "side": "right",
+      "color_hex": "#F43F5E",
+      "neuron_count": 3159,
+      "vertex_count": 240,
+      "triangle_count": 476,
+      "positions_byte_offset": 2256504,
+      "normals_byte_offset": 2259384,
+      "indices_byte_offset": 2262264,
+      "index_type": "uint32",
+      "centroid_um": [
+        -1.478,
+        -312.845,
+        -143.439
+      ],
+      "bbox_min_um": [
+        -71.924,
+        -421.051,
+        -293.166
+      ],
+      "bbox_max_um": [
+        65.356,
+        -200.061,
+        -0.286
+      ],
+      "explode_dir": [
+        0.0668,
+        -0.8675,
+        -0.4929
+      ],
+      "volume_um3": 3013003.02,
+      "surface_area_um2": 118770.26,
+      "pitch_um": 28.0,
+      "sigma_um": 35.0
+    },
+    {
+      "id": "vnc_ascending_tracts__left",
+      "region_id": "vnc_ascending_tracts",
+      "macro_lobe_id": "vnc_sensory_ascending",
+      "side": "left",
+      "color_hex": "#E11D48",
+      "neuron_count": 939,
+      "vertex_count": 1598,
+      "triangle_count": 3188,
+      "positions_byte_offset": 2267976,
+      "normals_byte_offset": 2287152,
+      "indices_byte_offset": 2306328,
+      "index_type": "uint32",
+      "centroid_um": [
+        -57.274,
+        -269.069,
+        -54.373
+      ],
+      "bbox_min_um": [
+        -134.263,
+        -472.413,
+        -291.056
+      ],
+      "bbox_max_um": [
+        8.811,
+        -28.137,
+        183.281
+      ],
+      "explode_dir": [
+        -0.1061,
+        -0.9147,
+        -0.39
+      ],
+      "volume_um3": 3708578.95,
+      "surface_area_um2": 217936.22,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    },
+    {
+      "id": "vnc_ascending_tracts__right",
+      "region_id": "vnc_ascending_tracts",
+      "macro_lobe_id": "vnc_sensory_ascending",
+      "side": "right",
+      "color_hex": "#E11D48",
+      "neuron_count": 915,
+      "vertex_count": 1408,
+      "triangle_count": 2808,
+      "positions_byte_offset": 2344584,
+      "normals_byte_offset": 2361480,
+      "indices_byte_offset": 2378376,
+      "index_type": "uint32",
+      "centroid_um": [
+        20.61,
+        -264.692,
+        -61.567
+      ],
+      "bbox_min_um": [
+        -59.261,
+        -464.175,
+        -315.326
+      ],
+      "bbox_max_um": [
+        109.644,
+        -55.561,
+        179.129
+      ],
+      "explode_dir": [
+        0.0515,
+        -0.9119,
+        -0.4073
+      ],
+      "volume_um3": 4125103.36,
+      "surface_area_um2": 226839.38,
+      "pitch_um": 15.8,
+      "sigma_um": 19.75
+    },
+    {
+      "id": "vnc_abdominal_ganglion__center",
+      "region_id": "vnc_abdominal_ganglion",
+      "macro_lobe_id": "vnc_abdominal_reproductive",
+      "side": "center",
+      "color_hex": "#C026D3",
+      "neuron_count": 2200,
+      "vertex_count": 731,
+      "triangle_count": 1480,
+      "positions_byte_offset": 2412072,
+      "normals_byte_offset": 2420844,
+      "indices_byte_offset": 2429616,
+      "index_type": "uint32",
+      "centroid_um": [
+        -22.011,
+        -361.92,
+        -255.776
+      ],
+      "bbox_min_um": [
+        -108.886,
+        -479.873,
+        -346.497
+      ],
+      "bbox_max_um": [
+        59.012,
+        -245.998,
+        -177.605
+      ],
+      "explode_dir": [
+        -0.0257,
+        -0.8101,
+        -0.5857
+      ],
+      "volume_um3": 1791058.44,
+      "surface_area_um2": 102380.83,
+      "pitch_um": 14.5,
+      "sigma_um": 19.58
+    }
+  ]
+}

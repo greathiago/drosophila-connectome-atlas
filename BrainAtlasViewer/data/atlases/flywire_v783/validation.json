@@ -1,0 +1,516 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_id": "flywire_v783",
+  "generated_at_utc": "2026-12-14T11:51:48.064291+00:00",
+  "elapsed_sec": 6.97,
+  "voxel_grid": {
+    "pitch_um": 8.0,
+    "origin_um": [
+      -469.408,
+      -234.672,
+      -179.681
+    ],
+    "shape": [
+      128,
+      60,
+      48
+    ],
+    "origin_raw_fafb_um": [
+      495.252,
+      247.124,
+      139.68
+    ],
+    "brain_center_viewer_um": [
+      27.309,
+      -11.068,
+      -25.769
+    ]
+  },
+  "template_comparisons": {
+    "whole_brain_vs_FLYWIRE_whole_brain": {
+      "voxel_pitch_um": 8.0,
+      "dice_dsc": 0.8875,
+      "iou_jaccard": 0.7977,
+      "hd95_um": 32.0,
+      "hd95_rec_to_ref_um": 34.87,
+      "hd95_ref_to_rec_um": 26.53,
+      "mean_symmetric_surface_dist_um": 11.35,
+      "reconstructed_volume_um3": 36033536.0,
+      "reference_volume_um3": 31972864.0,
+      "volume_ratio": 1.127,
+      "reconstructed_voxels": 70378,
+      "reference_voxels": 62447,
+      "intersection_voxels": 58938
+    },
+    "central_brain_vs_FLYWIRE_central": {
+      "voxel_pitch_um": 8.0,
+      "dice_dsc": 0.716,
+      "iou_jaccard": 0.5577,
+      "hd95_um": 40.79,
+      "hd95_rec_to_ref_um": 40.79,
+      "hd95_ref_to_rec_um": 40.79,
+      "mean_symmetric_surface_dist_um": 21.25,
+      "reconstructed_volume_um3": 28754944.0,
+      "reference_volume_um3": 20326912.0,
+      "volume_ratio": 1.4146,
+      "reconstructed_voxels": 56162,
+      "reference_voxels": 39701,
+      "intersection_voxels": 34320
+    },
+    "central_brain_vs_JRC2018F_rigid": {
+      "voxel_pitch_um": 8.0,
+      "dice_dsc": 0.4922,
+      "iou_jaccard": 0.3264,
+      "hd95_um": 75.51,
+      "hd95_rec_to_ref_um": 81.58,
+      "hd95_ref_to_rec_um": 51.22,
+      "mean_symmetric_surface_dist_um": 36.3,
+      "reconstructed_volume_um3": 28754944.0,
+      "reference_volume_um3": 10185216.0,
+      "volume_ratio": 2.8232,
+      "reconstructed_voxels": 56162,
+      "reference_voxels": 19893,
+      "intersection_voxels": 18716
+    },
+    "whole_brain_vs_JRC2018F_rigid": {
+      "voxel_pitch_um": 8.0,
+      "dice_dsc": 0.4231,
+      "iou_jaccard": 0.2683,
+      "hd95_um": 94.99,
+      "hd95_rec_to_ref_um": 108.81,
+      "hd95_ref_to_rec_um": 57.13,
+      "mean_symmetric_surface_dist_um": 46.7,
+      "reconstructed_volume_um3": 36033536.0,
+      "reference_volume_um3": 10198528.0,
+      "volume_ratio": 3.5332,
+      "reconstructed_voxels": 70378,
+      "reference_voxels": 19919,
+      "intersection_voxels": 19103
+    },
+    "whole_brain_vs_JRC2018F_isotropic_scaled": {
+      "voxel_pitch_um": 8.0,
+      "dice_dsc": 0.7201,
+      "iou_jaccard": 0.5627,
+      "hd95_um": 57.13,
+      "hd95_rec_to_ref_um": 46.65,
+      "hd95_ref_to_rec_um": 65.97,
+      "mean_symmetric_surface_dist_um": 23.38,
+      "reconstructed_volume_um3": 36033536.0,
+      "reference_volume_um3": 42609152.0,
+      "volume_ratio": 0.8457,
+      "reconstructed_voxels": 70378,
+      "reference_voxels": 83221,
+      "intersection_voxels": 55307,
+      "isotropic_scale_factor": 1.6619
+    }
+  },
+  "neuron_enclosure": {
+    "total_neurons": 139248,
+    "inside_strict_count": 128148,
+    "inside_strict_pct": 92.03,
+    "inside_within_1vox_count": 133677,
+    "inside_within_1vox_pct": 96.0,
+    "by_region": {
+      "cb_ascending_interneurons": {
+        "neuron_count": 1750,
+        "inside_strict_count": 1648,
+        "inside_strict_pct": 94.17,
+        "inside_within_1vox_count": 1707,
+        "inside_within_1vox_pct": 97.54
+      },
+      "cb_gnathal_sez": {
+        "neuron_count": 4229,
+        "inside_strict_count": 3926,
+        "inside_strict_pct": 92.84,
+        "inside_within_1vox_count": 4050,
+        "inside_within_1vox_pct": 95.77
+      },
+      "cb_inferior_posterior_central": {
+        "neuron_count": 2614,
+        "inside_strict_count": 2407,
+        "inside_strict_pct": 92.08,
+        "inside_within_1vox_count": 2508,
+        "inside_within_1vox_pct": 95.94
+      },
+      "cb_superior_protocerebrum": {
+        "neuron_count": 7505,
+        "inside_strict_count": 6793,
+        "inside_strict_pct": 90.51,
+        "inside_within_1vox_count": 7134,
+        "inside_within_1vox_pct": 95.06
+      },
+      "cb_ventrolateral_protocerebrum": {
+        "neuron_count": 6641,
+        "inside_strict_count": 5916,
+        "inside_strict_pct": 89.08,
+        "inside_within_1vox_count": 6237,
+        "inside_within_1vox_pct": 93.92
+      },
+      "chemo_gustatory_sensory": {
+        "neuron_count": 408,
+        "inside_strict_count": 383,
+        "inside_strict_pct": 93.87,
+        "inside_within_1vox_count": 403,
+        "inside_within_1vox_pct": 98.77
+      },
+      "cx_anterior_visual_tubu": {
+        "neuron_count": 150,
+        "inside_strict_count": 141,
+        "inside_strict_pct": 94.0,
+        "inside_within_1vox_count": 149,
+        "inside_within_1vox_pct": 99.33
+      },
+      "cx_columnar_compass": {
+        "neuron_count": 1243,
+        "inside_strict_count": 1141,
+        "inside_strict_pct": 91.79,
+        "inside_within_1vox_count": 1187,
+        "inside_within_1vox_pct": 95.49
+      },
+      "cx_ring_tangential": {
+        "neuron_count": 1632,
+        "inside_strict_count": 1467,
+        "inside_strict_pct": 89.89,
+        "inside_within_1vox_count": 1526,
+        "inside_within_1vox_pct": 93.5
+      },
+      "mb_dopaminergic_modulatory": {
+        "neuron_count": 335,
+        "inside_strict_count": 313,
+        "inside_strict_pct": 93.43,
+        "inside_within_1vox_count": 315,
+        "inside_within_1vox_pct": 94.03
+      },
+      "mb_kenyon_cells": {
+        "neuron_count": 5177,
+        "inside_strict_count": 4801,
+        "inside_strict_pct": 92.74,
+        "inside_within_1vox_count": 5040,
+        "inside_within_1vox_pct": 97.35
+      },
+      "mb_output_neurons": {
+        "neuron_count": 96,
+        "inside_strict_count": 90,
+        "inside_strict_pct": 93.75,
+        "inside_within_1vox_count": 90,
+        "inside_within_1vox_pct": 93.75
+      },
+      "ol_lamina": {
+        "neuron_count": 13327,
+        "inside_strict_count": 11982,
+        "inside_strict_pct": 89.91,
+        "inside_within_1vox_count": 12686,
+        "inside_within_1vox_pct": 95.19
+      },
+      "ol_lobula_complex": {
+        "neuron_count": 9035,
+        "inside_strict_count": 8146,
+        "inside_strict_pct": 90.16,
+        "inside_within_1vox_count": 8461,
+        "inside_within_1vox_pct": 93.65
+      },
+      "ol_medulla_intrinsic": {
+        "neuron_count": 18843,
+        "inside_strict_count": 17965,
+        "inside_strict_pct": 95.34,
+        "inside_within_1vox_count": 18737,
+        "inside_within_1vox_pct": 99.44
+      },
+      "ol_medulla_lobula": {
+        "neuron_count": 28815,
+        "inside_strict_count": 26840,
+        "inside_strict_pct": 93.15,
+        "inside_within_1vox_count": 27930,
+        "inside_within_1vox_pct": 96.93
+      },
+      "ol_medulla_lobula_plate": {
+        "neuron_count": 7521,
+        "inside_strict_count": 6877,
+        "inside_strict_pct": 91.44,
+        "inside_within_1vox_count": 7313,
+        "inside_within_1vox_pct": 97.23
+      },
+      "ol_visual_sensory": {
+        "neuron_count": 11397,
+        "inside_strict_count": 10463,
+        "inside_strict_pct": 91.8,
+        "inside_within_1vox_count": 10720,
+        "inside_within_1vox_pct": 94.06
+      },
+      "olf_antennal_lobe": {
+        "neuron_count": 1154,
+        "inside_strict_count": 1026,
+        "inside_strict_pct": 88.91,
+        "inside_within_1vox_count": 1049,
+        "inside_within_1vox_pct": 90.9
+      },
+      "olf_lateral_horn": {
+        "neuron_count": 1607,
+        "inside_strict_count": 1451,
+        "inside_strict_pct": 90.29,
+        "inside_within_1vox_count": 1508,
+        "inside_within_1vox_pct": 93.84
+      },
+      "olf_sensory_receptors": {
+        "neuron_count": 2385,
+        "inside_strict_count": 2267,
+        "inside_strict_pct": 95.05,
+        "inside_within_1vox_count": 2314,
+        "inside_within_1vox_pct": 97.02
+      },
+      "out_descending": {
+        "neuron_count": 1303,
+        "inside_strict_count": 1175,
+        "inside_strict_pct": 90.18,
+        "inside_within_1vox_count": 1214,
+        "inside_within_1vox_pct": 93.17
+      },
+      "out_endocrine": {
+        "neuron_count": 80,
+        "inside_strict_count": 71,
+        "inside_strict_pct": 88.75,
+        "inside_within_1vox_count": 71,
+        "inside_within_1vox_pct": 88.75
+      },
+      "out_motor": {
+        "neuron_count": 110,
+        "inside_strict_count": 96,
+        "inside_strict_pct": 87.27,
+        "inside_within_1vox_count": 101,
+        "inside_within_1vox_pct": 91.82
+      },
+      "sens_ascending_body": {
+        "neuron_count": 538,
+        "inside_strict_count": 538,
+        "inside_strict_pct": 100.0,
+        "inside_within_1vox_count": 538,
+        "inside_within_1vox_pct": 100.0
+      },
+      "sens_mechano_auditory": {
+        "neuron_count": 2791,
+        "inside_strict_count": 2547,
+        "inside_strict_pct": 91.26,
+        "inside_within_1vox_count": 2636,
+        "inside_within_1vox_pct": 94.45
+      },
+      "vc_visual_centrifugal": {
+        "neuron_count": 524,
+        "inside_strict_count": 472,
+        "inside_strict_pct": 90.08,
+        "inside_within_1vox_count": 483,
+        "inside_within_1vox_pct": 92.18
+      },
+      "vp_lobula_columnar": {
+        "neuron_count": 5509,
+        "inside_strict_count": 4910,
+        "inside_strict_pct": 89.13,
+        "inside_within_1vox_count": 5180,
+        "inside_within_1vox_pct": 94.03
+      },
+      "vp_medulla_anterior_optic": {
+        "neuron_count": 2529,
+        "inside_strict_count": 2296,
+        "inside_strict_pct": 90.79,
+        "inside_within_1vox_count": 2390,
+        "inside_within_1vox_pct": 94.5
+      }
+    }
+  },
+  "bilateral_symmetry": {
+    "bilateral_region_count": 27,
+    "mean_volume_symmetry_index": 0.9317,
+    "median_volume_asymmetry_pct": 8.26,
+    "mean_mirror_overlap_dice": 0.5966,
+    "by_region": {
+      "cb_ascending_interneurons": {
+        "left_volume_um3": 38781.2,
+        "right_volume_um3": 32958.2,
+        "volume_asymmetry_pct": 16.23,
+        "volume_symmetry_index": 0.9188,
+        "mirror_overlap_dice": 0.7266
+      },
+      "cb_gnathal_sez": {
+        "left_volume_um3": 1592290.8,
+        "right_volume_um3": 1592082.3,
+        "volume_asymmetry_pct": 0.01,
+        "volume_symmetry_index": 0.9999,
+        "mirror_overlap_dice": 0.7115
+      },
+      "cb_inferior_posterior_central": {
+        "left_volume_um3": 3080088.5,
+        "right_volume_um3": 3085320.1,
+        "volume_asymmetry_pct": 0.17,
+        "volume_symmetry_index": 0.9992,
+        "mirror_overlap_dice": 0.6992
+      },
+      "cb_superior_protocerebrum": {
+        "left_volume_um3": 1840238.7,
+        "right_volume_um3": 1682805.8,
+        "volume_asymmetry_pct": 8.94,
+        "volume_symmetry_index": 0.9553,
+        "mirror_overlap_dice": 0.7717
+      },
+      "cb_ventrolateral_protocerebrum": {
+        "left_volume_um3": 2158892.5,
+        "right_volume_um3": 2319160.5,
+        "volume_asymmetry_pct": 7.16,
+        "volume_symmetry_index": 0.9642,
+        "mirror_overlap_dice": 0.7269
+      },
+      "chemo_gustatory_sensory": {
+        "left_volume_um3": 393336.0,
+        "right_volume_um3": 485684.0,
+        "volume_asymmetry_pct": 21.01,
+        "volume_symmetry_index": 0.8949,
+        "mirror_overlap_dice": 0.7981
+      },
+      "cx_anterior_visual_tubu": {
+        "left_volume_um3": 49495.1,
+        "right_volume_um3": 45570.5,
+        "volume_asymmetry_pct": 8.26,
+        "volume_symmetry_index": 0.9587,
+        "mirror_overlap_dice": 0.057
+      },
+      "mb_dopaminergic_modulatory": {
+        "left_volume_um3": 521137.5,
+        "right_volume_um3": 917216.1,
+        "volume_asymmetry_pct": 55.07,
+        "volume_symmetry_index": 0.7246,
+        "mirror_overlap_dice": 0.5998
+      },
+      "mb_kenyon_cells": {
+        "left_volume_um3": 257534.2,
+        "right_volume_um3": 251985.5,
+        "volume_asymmetry_pct": 2.18,
+        "volume_symmetry_index": 0.9891,
+        "mirror_overlap_dice": 0.314
+      },
+      "mb_output_neurons": {
+        "left_volume_um3": 1432720.7,
+        "right_volume_um3": 689811.5,
+        "volume_asymmetry_pct": 70.0,
+        "volume_symmetry_index": 0.65,
+        "mirror_overlap_dice": 0.5825
+      },
+      "ol_lamina": {
+        "left_volume_um3": 3680739.3,
+        "right_volume_um3": 3360035.5,
+        "volume_asymmetry_pct": 9.11,
+        "volume_symmetry_index": 0.9545,
+        "mirror_overlap_dice": 0.6218
+      },
+      "ol_lobula_complex": {
+        "left_volume_um3": 1112903.7,
+        "right_volume_um3": 1023468.7,
+        "volume_asymmetry_pct": 8.37,
+        "volume_symmetry_index": 0.9581,
+        "mirror_overlap_dice": 0.5701
+      },
+      "ol_medulla_intrinsic": {
+        "left_volume_um3": 2261427.1,
+        "right_volume_um3": 2422018.7,
+        "volume_asymmetry_pct": 6.86,
+        "volume_symmetry_index": 0.9657,
+        "mirror_overlap_dice": 0.4966
+      },
+      "ol_medulla_lobula": {
+        "left_volume_um3": 2715267.2,
+        "right_volume_um3": 3013134.8,
+        "volume_asymmetry_pct": 10.4,
+        "volume_symmetry_index": 0.948,
+        "mirror_overlap_dice": 0.5653
+      },
+      "ol_medulla_lobula_plate": {
+        "left_volume_um3": 807005.1,
+        "right_volume_um3": 727262.2,
+        "volume_asymmetry_pct": 10.39,
+        "volume_symmetry_index": 0.948,
+        "mirror_overlap_dice": 0.4883
+      },
+      "ol_visual_sensory": {
+        "left_volume_um3": 2066461.7,
+        "right_volume_um3": 1454733.7,
+        "volume_asymmetry_pct": 34.75,
+        "volume_symmetry_index": 0.8263,
+        "mirror_overlap_dice": 0.4528
+      },
+      "olf_antennal_lobe": {
+        "left_volume_um3": 804448.6,
+        "right_volume_um3": 1160698.0,
+        "volume_asymmetry_pct": 36.26,
+        "volume_symmetry_index": 0.8187,
+        "mirror_overlap_dice": 0.6761
+      },
+      "olf_lateral_horn": {
+        "left_volume_um3": 751737.3,
+        "right_volume_um3": 917752.2,
+        "volume_asymmetry_pct": 19.89,
+        "volume_symmetry_index": 0.9006,
+        "mirror_overlap_dice": 0.5757
+      },
+      "olf_sensory_receptors": {
+        "left_volume_um3": 763276.6,
+        "right_volume_um3": 828252.1,
+        "volume_asymmetry_pct": 8.17,
+        "volume_symmetry_index": 0.9592,
+        "mirror_overlap_dice": 0.7434
+      },
+      "out_descending": {
+        "left_volume_um3": 2443991.8,
+        "right_volume_um3": 2605640.9,
+        "volume_asymmetry_pct": 6.4,
+        "volume_symmetry_index": 0.968,
+        "mirror_overlap_dice": 0.7554
+      },
+      "out_endocrine": {
+        "left_volume_um3": 653659.0,
+        "right_volume_um3": 660833.0,
+        "volume_asymmetry_pct": 1.09,
+        "volume_symmetry_index": 0.9945,
+        "mirror_overlap_dice": 0.4077
+      },
+      "out_motor": {
+        "left_volume_um3": 629726.0,
+        "right_volume_um3": 658760.5,
+        "volume_asymmetry_pct": 4.51,
+        "volume_symmetry_index": 0.9775,
+        "mirror_overlap_dice": 0.5928
+      },
+      "sens_ascending_body": {
+        "left_volume_um3": 34129.4,
+        "right_volume_um3": 34122.8,
+        "volume_asymmetry_pct": 0.02,
+        "volume_symmetry_index": 0.9999,
+        "mirror_overlap_dice": 0.7126
+      },
+      "sens_mechano_auditory": {
+        "left_volume_um3": 489476.4,
+        "right_volume_um3": 456439.3,
+        "volume_asymmetry_pct": 6.99,
+        "volume_symmetry_index": 0.9651,
+        "mirror_overlap_dice": 0.7352
+      },
+      "vc_visual_centrifugal": {
+        "left_volume_um3": 2176813.4,
+        "right_volume_um3": 2381426.4,
+        "volume_asymmetry_pct": 8.98,
+        "volume_symmetry_index": 0.9551,
+        "mirror_overlap_dice": 0.6765
+      },
+      "vp_lobula_columnar": {
+        "left_volume_um3": 628328.1,
+        "right_volume_um3": 638849.1,
+        "volume_asymmetry_pct": 1.66,
+        "volume_symmetry_index": 0.9917,
+        "mirror_overlap_dice": 0.4507
+      },
+      "vp_medulla_anterior_optic": {
+        "left_volume_um3": 3648249.0,
+        "right_volume_um3": 3861743.2,
+        "volume_asymmetry_pct": 5.69,
+        "volume_symmetry_index": 0.9716,
+        "mirror_overlap_dice": 0.6004
+      }
+    }
+  }
+}

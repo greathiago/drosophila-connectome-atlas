@@ -1,0 +1,61 @@
+{
+  "title": "Drosophila Connectome Atlas: Whole-Brain (FlyWire FAFB v783) & Whole-CNS (Male CNS v1.0) Functional Parcellation, Comparative Connectomics, and Causal Virtual Neurophysiology",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "description": "Self-contained open-source computational neuroanatomy repository and interactive offline 3D WebGL Constellation Explorer covering 100% of the adult female Drosophila melanogaster brain connectome (FlyWire FAFB v783: 139,248 neurons, 54.49M synapses, 8 macro-lobes / 29 sub-regions, Dice 0.8875 vs. FLYWIRE_whole_brain.ply) and the complete adult male central nervous system connectome (Janelia FlyEM Male CNS v1.0: 164,587 traced connected neurons across Brain, Cervical Connective, and Ventral Nerve Cord, 124.03M synapses, 12 macro-lobes / 38 sub-regions). Includes complete reproducible Python pipelines for hierarchical parcellation, 3D volumetric surface reconstruction, template validation, cross-individual plasticity and sexual dimorphism statistics, n=10 multi-seed Leaky Integrate-and-Fire (LIF) virtual neurophysiology with causal in silico ablations, 300-DPI figure generation, offline PDF rendering, and both full-length research manuscripts.",
+  "creators": [
+    {
+      "name": "Thiago",
+      "affiliation": "Independent Computational Neuroanatomy Research"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Drosophila melanogaster",
+    "connectomics",
+    "FlyWire FAFB v783",
+    "Male CNS v1.0",
+    "ventral nerve cord",
+    "cervical connective",
+    "3D brain atlas",
+    "virtual neurophysiology",
+    "leaky integrate-and-fire",
+    "synaptic plasticity",
+    "sexual dimorphism",
+    "WebGL"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41586-024-07558-y",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41586-024-07686-5",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41586-024-07763-9",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://codex.flywire.ai/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://neuprint.janelia.org/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ]
+}

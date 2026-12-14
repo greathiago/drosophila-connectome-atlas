@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroAtlas 3D — Constelação Neural &amp; Explorador Volumétrico</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.min.js",
+        "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Top Floating Studio Header -->
+    <header id="top-bar" class="glass-panel">
+      <div class="top-left">
+        <button id="btn-toggle-left" class="icon-btn active" title="Mostrar/Ocultar Painel de Controle">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/>
+          </svg>
+        </button>
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <div>
+            <h1>NeuroAtlas 3D</h1>
+            <span class="brand-sub">Constelação Neural &amp; Conectômica</span>
+          </div>
+        </div>
+        <div class="atlas-selector-wrap">
+          <select id="atlas-select" title="Selecionar Atlas Neural (index.json)"></select>
+          <span class="multi-brain-pill" title="Arquitetura unificada multi-atlas: conecte novos cérebros e sistemas nervosos via data/atlases/index.json">
+            Multi-Atlas • Brain &amp; CNS
+          </span>
+        </div>
+      </div>
+
+      <div class="top-center">
+        <div class="segmented-control" id="color-mode-control" role="radiogroup" aria-label="Modo de Coloração">
+          <button class="seg-btn active" data-mode="anatomy">Anatomia (Lobos)</button>
+          <button class="seg-btn" data-mode="nt">Neurotransmissor</button>
+          <button class="seg-btn" data-mode="experiment">Experimento (Heatmap)</button>
+        </div>
+      </div>
+
+      <div class="top-right">
+        <button id="btn-toggle-tracts" class="chip-btn" title="Exibir Tratos Sinápticos 3D (Tubos)">
+          <span class="chip-indicator"></span>Tratos 3D
+        </button>
+        <button id="btn-toggle-orbit" class="chip-btn" title="Ativar/Pausar Auto-Órbita Cinemática">
+          <span class="chip-indicator"></span>Auto-Órbita
+        </button>
+        <button id="btn-toggle-grid" class="chip-btn active" title="Exibir Grade de Referência (µm)">
+          <span class="chip-indicator"></span>Grade
+        </button>
+        <button id="btn-screenshot" class="icon-btn" title="Capturar Imagem PNG">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+        </button>
+        <button id="btn-toggle-right" class="icon-btn active" title="Mostrar/Ocultar Inspetor Científico">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="15" y1="3" x2="15" y2="21"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div id="workspace">
+      <!-- Left Dissection & Region Tree Panel -->
+      <aside id="left-panel" class="side-panel glass-panel">
+        <div class="panel-scroll">
+          <!-- Constellation & Filaments Controls -->
+          <section class="panel-section constellation-section" id="constellation-section">
+            <div class="section-header">
+              <h2>Estrelas &amp; Filamentos</h2>
+              <span class="badge-subtle" id="constellation-stats-badge">0 estrelas</span>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="slider-star-size">Brilho / Tamanho das Estrelas</label>
+                <span id="val-star-size" class="mono-val">100%</span>
+              </div>
+              <input type="range" id="slider-star-size" min="40" max="220" value="100" step="5" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="slider-filament-glow">Densidade / Brilho dos Filamentos</label>
+                <span id="val-filament-glow" class="mono-val">65%</span>
+              </div>
+              <input type="range" id="slider-filament-glow" min="0" max="100" value="65" step="5" />
+            </div>
+
+            <div class="toggle-pair-row">
+              <button id="btn-toggle-halo" class="toggle-pill active" title="Exibir casca anatômica translúcida sutil (6%) no modo Constelação">
+                <span class="chip-indicator"></span>Halo Anatômico
+              </button>
+              <button id="btn-toggle-orbit-panel" class="toggle-pill" title="Rotação orbital suave ao redor do atlas">
+                <span class="chip-indicator"></span>Auto-Órbita
+              </button>
+            </div>
+          </section>
+
+          <!-- Experiment Control Card (Highlighted when in Experiment mode) -->
+          <section class="panel-section" id="experiment-section">
+            <div class="section-header">
+              <h2>Experimentos Virtuais (Heatmap)</h2>
+              <span class="badge-subtle" id="exp-count-badge">0</span>
+            </div>
+            <select id="experiment-select" class="full-select"></select>
+            <div id="experiment-summary" class="exp-summary-box hidden"></div>
+          </section>
+
+          <!-- Dissection Sliders -->
+          <section class="panel-section">
+            <div class="section-header">
+              <h2>Dissecção Volumétrica</h2>
+              <button id="btn-reset-dissection" class="link-btn">Resetar</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="slider-explode">Explodir / Separar Regiões</label>
+                <span id="val-explode" class="mono-val">0%</span>
+              </div>
+              <input type="range" id="slider-explode" min="0" max="100" value="0" step="1" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="slider-opacity">Opacidade dos Lobos / Vidro</label>
+                <span id="val-opacity" class="mono-val">92%</span>
+              </div>
+              <input type="range" id="slider-opacity" min="15" max="100" value="92" step="1" />
+            </div>
+
+            <!-- 3D Clipping Planes -->
+            <div class="subsection-box">
+              <div class="subsection-header">
+                <span>Fatia 3D (Cortes Anatômicos)</span>
+                <button id="btn-reset-slices" class="link-btn">Limpar Cortes</button>
+              </div>
+
+              <div class="slice-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="clip-x-enable" />
+                  <span>Sagital (X)</span>
+                </label>
+                <input type="range" id="clip-x-slider" min="-420" max="420" value="420" step="2" disabled />
+                <span id="clip-x-val" class="mono-val-sm">OFF</span>
+              </div>
+
+              <div class="slice-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="clip-y-enable" />
+                  <span>Horizontal (Y)</span>
+                </label>
+                <input type="range" id="clip-y-slider" min="-220" max="220" value="220" step="2" disabled />
+                <span id="clip-y-val" class="mono-val-sm">OFF</span>
+              </div>
+
+              <div class="slice-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="clip-z-enable" />
+                  <span>Coronal (Z)</span>
+                </label>
+                <input type="range" id="clip-z-slider" min="-160" max="160" value="160" step="2" disabled />
+                <span id="clip-z-val" class="mono-val-sm">OFF</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Quick Dissection Presets (Adaptive per Atlas) -->
+          <section class="panel-section">
+            <div class="section-header">
+              <h2>Presets de Dissecção</h2>
+              <span class="badge-subtle" id="atlas-scope-badge">Cérebro</span>
+            </div>
+            <div class="preset-grid" id="preset-grid">
+              <!-- Populated dynamically by app.js based on loaded atlas -->
+            </div>
+          </section>
+
+          <!-- Overlay Controls (Tracts) -->
+          <section class="panel-section">
+            <div class="section-header">
+              <h2>Tratos &amp; Sobreposições</h2>
+            </div>
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="slider-tracts">Top Tratos Sinápticos (3D)</label>
+                <span id="val-tracts" class="mono-val">40</span>
+              </div>
+              <input type="range" id="slider-tracts" min="5" max="120" value="40" step="5" />
+              <div class="micro-note">Com região selecionada, destaca apenas vias de entrada/saída dela.</div>
+            </div>
+          </section>
+
+          <!-- Hierarchical Region Tree -->
+          <section class="panel-section tree-section">
+            <div class="section-header">
+              <h2>Árvore Anatômica</h2>
+              <span id="region-count-badge" class="badge-subtle">8 lobos • 29 regiões</span>
+            </div>
+            <div class="search-wrap">
+              <input type="text" id="region-search" placeholder="Buscar região, função ou analogia..." />
+            </div>
+            <div id="region-tree" class="region-tree"></div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- Center 3D Viewport -->
+      <main id="viewport-container">
+        <div class="cosmic-backdrop" aria-hidden="true"></div>
+        <canvas id="three-canvas"></canvas>
+
+        <!-- Floating Top-Center 5-Mode Display Selector -->
+        <div id="display-mode-bar" class="glass-panel" role="radiogroup" aria-label="Modo de Visualização 3D">
+          <button class="display-mode-btn active" data-display="constellation" title="Galáxia neural: estrelas luminosas + filamentos sinápticos reais">
+            <span class="mode-glyph">✦</span>Constelação
+          </button>
+          <button class="display-mode-btn" data-display="hybrid" title="Constelação envolvida por lobos de vidro translúcido">
+            <span class="mode-glyph">◈</span>Híbrido
+          </button>
+          <button class="display-mode-btn" data-display="volumetric" title="Lobos anatômicos sólidos com iluminação de estúdio">
+            <span class="mode-glyph">◉</span>Lobos
+          </button>
+          <button class="display-mode-btn" data-display="wireframe" title="Contornos em malha Raio-X com filamentos conectômicos">
+            <span class="mode-glyph">⬡</span>Raio-X
+          </button>
+          <button class="display-mode-btn" data-display="pulse" title="Pulsos luminosos animados percorrendo as vias sinápticas">
+            <span class="mode-glyph">⚡</span>Fluxo
+          </button>
+        </div>
+
+        <!-- Loading Overlay -->
+        <div id="loading-overlay">
+          <div class="loader-card glass-panel">
+            <div class="spinner"></div>
+            <div id="loading-title">Carregando Atlas Neural 3D...</div>
+            <div id="loading-detail" class="mono-val-sm">Inicializando WebGL, constelação e malhas volumétricas</div>
+          </div>
+        </div>
+
+        <!-- Hover Tooltip -->
+        <div id="hover-tooltip" class="hidden"></div>
+
+        <!-- Bottom-Left Legend -->
+        <div id="viewport-legend" class="glass-panel"></div>
+
+        <!-- Bottom-Center Camera Presets -->
+        <div id="camera-toolbar" class="glass-panel">
+          <button class="cam-btn" data-cam="anterior" title="Vista Frontal (+Z)">Frontal</button>
+          <button class="cam-btn" data-cam="posterior" title="Vista Posterior (-Z)">Posterior</button>
+          <button class="cam-btn" data-cam="dorsal" title="Vista Dorsal (+Y)">Dorsal</button>
+          <button class="cam-btn" data-cam="ventral" title="Vista Ventral (-Y)">Ventral</button>
+          <button class="cam-btn" data-cam="left" title="Vista Esquerda (-X)">Esquerda</button>
+          <button class="cam-btn" data-cam="right" title="Vista Direita (+X)">Direita</button>
+          <button class="cam-btn" data-cam="iso" title="Vista Isométrica">Isométrica</button>
+          <span class="toolbar-sep"></span>
+          <button class="cam-btn cam-reset" data-cam="reset" title="Resetar Câmera (R)">Reset</button>
+        </div>
+
+        <!-- Bottom-Right Scale Bar + Anatomical Orientation Gizmo -->
+        <div id="hud-spatial" class="glass-panel">
+          <canvas id="orientation-gizmo" width="84" height="84" title="Orientação Anatômica (A/P, D/V, L/R)"></canvas>
+          <div class="scale-bar-wrap">
+            <div class="scale-bar-line" id="scale-bar-line"></div>
+            <div class="scale-bar-label mono-val-sm" id="scale-bar-label">100 µm</div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right Scientific Inspector Panel -->
+      <aside id="right-panel" class="side-panel glass-panel">
+        <div class="panel-scroll" id="inspector-content">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

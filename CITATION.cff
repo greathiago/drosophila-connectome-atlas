@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, 3D atlas, or either manuscript in your research, please cite this repository and the corresponding study."
+title: "Drosophila Connectome Atlas: Whole-Brain & Whole-CNS Functional Parcellation, Cross-Individual Comparison, and Causal Virtual Neurophysiology"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/greathiago/drosophila-connectome-atlas"
+url: "https://github.com/greathiago/drosophila-connectome-atlas"
+abstract: >-
+  Open-source computational neuroanatomy suite unifying 100% hierarchical 3D volumetric
+  parcellation, directed graph-theoretic analysis, cross-individual plasticity and sexual
+  dimorphism statistics, calibrated whole-brain and whole-CNS Leaky Integrate-and-Fire
+  (LIF) virtual neurophysiology with causal in silico ablations, and a zero-dependency
+  interactive 3D WebGL Constellation Explorer for adult Drosophila melanogaster
+  (Female FlyWire FAFB v783 and Male CNS v1.0).
+authors:
+  - given-names: "Thiago"
+    affiliation: "Independent Computational Neuroanatomy Research"
+keywords:
+  - Drosophila melanogaster
+  - connectomics
+  - FlyWire FAFB v783
+  - Male CNS v1.0
+  - whole-brain simulation
+  - leaky integrate-and-fire
+  - 3D brain atlas
+  - ventral nerve cord
+  - synaptic plasticity
+  - sexual dimorphism
+  - WebGL
+references:
+  - type: article
+    title: "Whole-Brain Functional Atlas, 3D Volumetric Validation, and Causal Virtual Neurophysiology of Drosophila melanogaster (FlyWire FAFB v783)"
+    authors:
+      - given-names: "Thiago"
+        affiliation: "Independent Computational Neuroanatomy Research"
+    year: 2026
+    url: "https://github.com/greathiago/drosophila-connectome-atlas/blob/main/papers/FlyWire_Drosophila_Whole_Brain_Functional_Atlas.pdf"
+  - type: article
+    title: "Whole-CNS Connectome Architecture, Cross-Individual Plasticity, Sexual Dimorphism, and Virtual Neurophysiology in Drosophila melanogaster (Male CNS v1.0 vs. Female FlyWire v783)"
+    authors:
+      - given-names: "Thiago"
+        affiliation: "Independent Computational Neuroanatomy Research"
+    year: 2026
+    url: "https://github.com/greathiago/drosophila-connectome-atlas/blob/main/papers/Male_CNS_Whole_Body_Connectome_and_Sex_Individual_Comparison.pdf"

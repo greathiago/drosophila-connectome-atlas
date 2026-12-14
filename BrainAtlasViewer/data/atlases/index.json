@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "default_atlas_id": "flywire_v783",
+  "atlases": [
+    {
+      "atlas_id": "flywire_v783",
+      "title_en": "FlyWire v783 Whole-Brain Connectome",
+      "title_pt": "Conectoma Cerebral Completo — Drosophila melanogaster (FlyWire v783)",
+      "species_or_model": "Drosophila melanogaster (FlyWire FAFB v783)",
+      "neuron_count": 139248,
+      "edge_count": 15091983,
+      "synapse_count": 54492922,
+      "region_count": 29,
+      "macro_lobe_count": 8,
+      "manifest_file": "flywire_v783/manifest.json",
+      "neurons_file": "flywire_v783/neurons_sample.bin",
+      "viewer_ready": true
+    },
+    {
+      "atlas_id": "male_cns_v1",
+      "title_en": "Male CNS v1.0 Whole-Body Connectome (Brain + VNC)",
+      "title_pt": "Conectoma Completo do SNC Masculino — Cérebro + Cordão Nervoso Ventral (FlyEM v1.0)",
+      "species_or_model": "Drosophila melanogaster — Male Whole CNS (Brain + Cervical Connective + VNC, Janelia FlyEM v1.0)",
+      "neuron_count": 164587,
+      "edge_count": 25563197,
+      "synapse_count": 124025046,
+      "region_count": 38,
+      "macro_lobe_count": 12,
+      "manifest_file": "male_cns_v1/manifest.json",
+      "neurons_file": "male_cns_v1/neurons_sample.bin",
+      "viewer_ready": true
+    }
+  ]
+}

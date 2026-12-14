@@ -1,0 +1,33 @@
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Raw & intermediate connectome datasets (download separately; see README.md)
+/data/
+!BrainAtlasViewer/data/
+*.parquet
+*.feather
+*.npz
+*.ply
+*.csv.gz
+*.tsv.gz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary screenshots & logs
+*.log
+tmp_screenshots/
+*_tmp.png
